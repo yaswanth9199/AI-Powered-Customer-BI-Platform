@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+
+# Demo video & temporary generated assets
+AI_Powered_Customer_BI_Platform_Demo.mp4
+demo_video_assets/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

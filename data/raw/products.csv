@@ -1,0 +1,45 @@
+product_id,product_name,category,subcategory,brand,unit_price,unit_cost,stock_level,reorder_point,supplier_lead_days
+P001,Wireless Noise-Cancelling Headphones,Electronics,Audio,SoundWave,189.0,96.0,90,39,5.0
+P002,True Wireless Earbuds Pro,Electronics,Audio,SoundWave,119.0,52.0,11,54,7.0
+P003,UltraHD 27-inch Monitor,Electronics,Displays,OptiView,349.0,215.0,44,27,6.0
+P004,Mechanical Gaming Keyboard,Electronics,Peripherals,KeyCraft,95.0,44.0,107,44,
+P005,Ergonomic Wireless Mouse,Electronics,Peripherals,KeyCraft,49.0,19.0,5,60,13.0
+P006,Smart Fitness Watch X2,Electronics,Wearables,PulseFit,165.0,78.0,102,52,4.0
+P007,Portable Bluetooth Speaker,Electronics,Audio,BeatBox,69.0,31.0,64,48,5.0
+P008,USB-C 10-in-1 Docking Hub,Electronics,Accessories,  voltlink ,58.0,24.0,68,42,7.0
+P009,Fast Charge Power Bank 20K,Electronics,Accessories,VoltLink,45.0,18.0,3,63,12.0
+P010,4K Streaming Webcam,Electronics,Peripherals,OptiView,84.0,41.0,446,30,15.0
+P011,Classic Slim-Fit Denim Jeans,Apparel,Bottoms,UrbanThread,64.0,28.0,106,50,10.0
+P012,Organic Cotton Crewneck Tee,Apparel,Tops,UrbanThread,26.0,9.0,17,69,13.0
+P013,All-Weather Hooded Jacket,Apparel,Outerwear,NorthPeak,129.0,62.0,61,35,16.0
+P014,Performance Running Shoes,Apparel,Footwear,StrideMax,114.0,51.0,126,48,4.0
+P015,Breathable Linen Shirt,Apparel,Tops,CoastalWear,52.0,22.0,92,37,16.0
+P016,Merino Wool Winter Sweater,Apparel,Outerwear,NorthPeak,98.0,49.0,39,25,15.0
+P017,Everyday Leather Loafers,Apparel,Footwear,StrideMax,89.0,42.0,55,28,9.0
+P018,Active Stretch Joggers,Apparel,Bottoms,PulseFit,54.0,21.0,79,46,6.0
+P019,Stainless Steel Air Fryer 5L,Home & Kitchen,Appliances,ChefMate,138.0,74.0,74,46,16.0
+P020,Espresso Pod Coffee Maker,Home & Kitchen,Appliances,BrewCraft,179.0,94.0,60,33,
+P021,Non-Stick Ceramic Cookware Set,Home & Kitchen,Cookware,ChefMate,149.0,78.0,43,30,10.0
+P022,Smart LED Ambient Desk Lamp,Home & Kitchen,Lighting,LumaHome,44.0,17.0,64,44,9.0
+P023,Memory Foam Orthopedic Pillow,Home & Kitchen,Bedding,CloudRest,42.0,16.0,14,56,13.0
+P024,Insulated Vacuum Flask 1L,Home & Kitchen,Drinkware,HydroPeak,32.0,11.0,110,65,16.0
+P025,Robotic Vacuum Cleaner Mini,Home & Kitchen,Appliances,CleanEase,229.0,134.0,31,23,15.0
+P026,Bamboo Organizer Tray Set,Home & Kitchen,Storage,LumaHome,29.0,12.0,417,31,5.0
+P027,Vitamin C Glow Serum 30ml,Beauty & Care,Skincare,DermaPure,38.0,11.0,15,60,5.0
+P028,Hydrating Gel Moisturizer,Beauty & Care,Skincare,DermaPure,34.0,10.5,117,54,8.0
+P029,Ionic Hair Dryer Pro,Beauty & Care,Haircare,SilkLine,88.0,43.0,84,32,14.0
+P030,Botanical Shampoo & Conditioner,Beauty & Care,Haircare,SilkLine,31.0,11.0,117,52,18.0
+P031,Precision Beard Trimmer Kit,Beauty & Care,Grooming,EdgePro,56.0,24.0,104,39,9.0
+P032,Mineral Sunscreen SPF 50,Beauty & Care,Skincare,DermaPure,24.0,8.0,109,50,7.0
+P033,Eco-Grip Yoga Mat 6mm,Sports & Outdoors,Fitness,ZenActive,39.0,14.0,114,48,5.0
+P034,Adjustable Dumbbell Set 20kg,Sports & Outdoors,Fitness,IronCore,159.0,89.0,10,24,16.0
+P035,Waterproof Trekking Backpack 35L,Sports & Outdoors,Outdoor Gear,NorthPeak,78.0,34.0,300,36,17.0
+P036,Resistance Band Workout Kit,Sports & Outdoors,Fitness,ZenActive,28.0,9.5,86,52,17.0
+P037,Lightweight Camping Tent 2P,Sports & Outdoors,Outdoor Gear,TrailBase,145.0,82.0,29,20,10.0
+P038,Smart Jump Rope Counter,Sports & Outdoors,Fitness,PulseFit,31.0,12.0,66,38,11.0
+P039,Data Science Strategy Playbook,Books & Office,Books,ApexPress,36.0,14.0,80,35,17.0
+P040,Hardcover Dotted Productivity Journal,Books & Office,Stationery,NoteCraft,22.0,7.0,92,49,6.0
+P041,Aluminum Laptop Stand,Books & Office,Office Gear,VoltLink,46.0,19.0,87,47,9.0
+P042,Noise-Dampening Desk Mat,Books & Office,Office Gear,NoteCraft,27.0,10.0,64,39,14.0
+P043,Executive Fountain Pen Gift Set,Books & Office,Stationery,NoteCraft,62.0,28.0,459,18,18.0
+P044,Ergonomic Lumbar Support Cushion,Books & Office,Office Gear,CloudRest,54.0,23.0,76,32,14.0

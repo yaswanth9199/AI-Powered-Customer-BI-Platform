@@ -1,0 +1,573 @@
+return_id,order_id,product_id,reason,refund_amount,return_date,status
+RET00001,O00001,P040,Wrong item delivered,22.0,2026-01-03,Refunded
+RET00002,O00003,P038,Late delivery,93.0,2026-11-08,Refunded
+RET00003,O00011,P013,Size or fit issue,109.65,2026-09-27,Refunded
+RET00004,O00014,P017,Size or fit issue,178.0,2026-04-17,Refunded
+RET00005,O00018,P028,Late delivery,32.3,2026-09-03,Approved
+RET00006,O00035,P007,Late delivery,69.0,2026-12-21,Refunded
+RET00007,O00036,P041,Damaged in transit,41.4,2026-05-30,Refunded
+RET00008,O00037,P040,Size or fit issue,20.9,2026-06-09,Refunded
+RET00009,O00040,P016,Defective product,98.0,2026-12-04,Pending Inspection
+RET00010,O00042,P039,Not as described,27.0,2026-12-18,Refunded
+RET00011,O00043,P013,Defective product,116.1,2026-11-16,Pending Inspection
+RET00012,O00045,P018,Not as described,45.9,2025-05-21,Approved
+RET00013,O00050,P025,Late delivery,229.0,2026-07-26,Refunded
+RET00014,O00066,P040,Late delivery,22.0,2026-02-13,Refunded
+RET00015,O00073,P013,Not as described,232.2,2026-12-05,Approved
+RET00016,O00075,P036,Changed mind,21.0,2026-12-11,Refunded
+RET00017,O00119,P034,Not as described,318.0,2026-11-27,Refunded
+RET00018,O00150,P017,Size or fit issue,142.4,2026-12-07,Refunded
+RET00019,O00156,P008,Late delivery,98.6,2025-12-23,Refunded
+RET00020,O00157,P017,Defective product,178.0,2026-01-25,Approved
+RET00021,O00170,P039,Damaged in transit,32.4,2026-09-18,Refunded
+RET00022,O00174,P016,Not as described,98.0,2026-07-01,Refunded
+RET00023,O00178,P030,Not as described,27.9,2026-11-24,Approved
+RET00024,O00185,P010,Size or fit issue,79.8,2026-11-20,Refunded
+RET00025,O00208,P001,Late delivery,189.0,2026-09-24,Approved
+RET00026,O00209,P023,Wrong item delivered,42.0,2026-11-23,Refunded
+RET00027,O00210,P026,Defective product,58.0,2026-12-22,Approved
+RET00028,O00232,P028,Wrong item delivered,102.0,2026-09-08,Refunded
+RET00029,O00243,P032,Late delivery,24.0,2026-03-17,Refunded
+RET00030,O00252,P012,Changed mind,62.4,2026-10-22,Refunded
+RET00031,O00257,P010,Late delivery,84.0,2026-07-25,Approved
+RET00032,O00259,P037,Not as described,145.0,2026-09-17,Refunded
+RET00033,O00270,P003,Damaged in transit,349.0,2025-08-10,Refunded
+RET00034,O00272,P021,Late delivery,119.2,2025-09-22,Refunded
+RET00035,O00283,P006,Changed mind,156.75,2026-05-29,Refunded
+RET00036,O00284,P031,Damaged in transit,56.0,2026-07-03,Refunded
+RET00037,O00285,P030,Damaged in transit,58.9,2026-07-25,Pending Inspection
+RET00038,O00293,P030,Late delivery,62.0,2026-12-22,Refunded
+RET00039,O00300,P005,Size or fit issue,88.2,2026-06-05,Refunded
+RET00040,O00311,P038,Late delivery,27.9,2026-12-22,Refunded
+RET00041,O00313,P035,Size or fit issue,78.0,2026-12-22,Refunded
+RET00042,O00327,P025,Defective product,389.3,2026-12-22,Refunded
+RET00043,O00330,P033,Damaged in transit,33.15,2026-07-10,Refunded
+RET00044,O00338,P026,Late delivery,23.2,2026-07-22,Refunded
+RET00045,O00349,P033,Size or fit issue,29.25,2026-10-19,Approved
+RET00046,O00361,P011,Late delivery,64.0,2026-10-11,Refunded
+RET00047,O00367,P005,Changed mind,49.0,2026-10-07,Refunded
+RET00048,O00370,P022,Changed mind,44.0,2026-04-09,Refunded
+RET00049,O00371,P042,Changed mind,81.0,2026-10-17,Refunded
+RET00050,O00377,P037,Defective product,108.75,2025-11-09,Pending Inspection
+RET00051,O00385,P012,Late delivery,26.0,2026-06-12,Refunded
+RET00052,O00388,P008,Late delivery,92.8,2026-09-30,Refunded
+RET00053,O00391,P011,Defective product,102.4,2026-08-03,Pending Inspection
+RET00054,O00399,P025,Late delivery,229.0,2026-02-26,Refunded
+RET00055,O00403,P032,Damaged in transit,21.6,2026-11-22,Refunded
+RET00056,O00408,P040,Late delivery,16.5,2026-10-25,Refunded
+RET00057,O00409,P014,Late delivery,114.0,2026-10-19,Approved
+RET00058,O00415,P006,Size or fit issue,165.0,2026-11-16,Refunded
+RET00059,O00417,P032,Changed mind,21.6,2026-12-08,Pending Inspection
+RET00060,O00419,P012,Defective product,20.8,2026-02-04,Pending Inspection
+RET00061,O00427,P017,Size or fit issue,89.0,2026-08-12,Refunded
+RET00062,O00457,P033,Late delivery,37.05,2026-08-31,Approved
+RET00063,O00460,P039,Not as described,36.0,2026-12-16,Approved
+RET00064,O00464,P035,Not as described,78.0,2026-07-18,Refunded
+RET00065,O00474,P009,Late delivery,42.75,2026-06-06,Refunded
+RET00066,O00496,P033,Late delivery,39.0,2026-09-08,Pending Inspection
+RET00067,O00506,P017,Size or fit issue,80.1,2026-10-20,Refunded
+RET00068,O00512,P016,Wrong item delivered,196.0,2026-05-12,Approved
+RET00069,O00518,P031,Size or fit issue,106.4,2026-10-09,Approved
+RET00070,O00541,P007,Wrong item delivered,103.5,2026-12-22,Pending Inspection
+RET00071,O00549,P028,Defective product,25.5,2026-12-22,Approved
+RET00072,O00553,P011,Wrong item delivered,54.4,2026-10-11,Refunded
+RET00073,O00555,P022,Not as described,132.0,2026-12-15,Pending Inspection
+RET00074,O00558,P013,Late delivery,129.0,2026-09-23,Refunded
+RET00075,O00562,P031,Late delivery,89.6,2025-10-14,Refunded
+RET00076,O00570,P038,Defective product,93.0,2026-07-25,Refunded
+RET00077,O00576,P032,Damaged in transit,22.8,2026-10-12,Refunded
+RET00078,O00581,P041,Wrong item delivered,117.3,2026-12-14,Refunded
+RET00079,O00583,P019,Changed mind,103.5,2025-11-30,Refunded
+RET00080,O00588,P037,Defective product,145.0,2026-06-24,Pending Inspection
+RET00081,O00606,P013,Size or fit issue,122.55,2025-12-29,Refunded
+RET00082,O00607,P015,Damaged in transit,52.0,2026-05-25,Refunded
+RET00083,O00610,P002,Changed mind,107.1,2026-10-28,Approved
+RET00084,O00623,P023,Damaged in transit,33.6,2026-12-22,Pending Inspection
+RET00085,O00626,P007,Not as described,69.0,2026-05-25,Pending Inspection
+RET00086,O00642,P024,Damaged in transit,32.0,2026-10-23,Refunded
+RET00087,O00643,P036,Late delivery,50.4,2026-11-06,Pending Inspection
+RET00088,O00657,P020,Size or fit issue,152.15,2026-05-21,Refunded
+RET00089,O00664,P044,Wrong item delivered,54.0,2026-11-01,Refunded
+RET00090,O00674,P028,Changed mind,54.4,2026-01-08,Refunded
+RET00091,O00677,P012,Defective product,23.4,2026-11-10,Approved
+RET00092,O00680,P009,Late delivery,45.0,2026-09-13,Refunded
+RET00093,O00681,P005,Changed mind,49.0,2026-10-12,Refunded
+RET00094,O00688,P030,Size or fit issue,27.9,2026-11-15,Refunded
+RET00095,O00701,P034,Late delivery,151.05,2026-09-21,Approved
+RET00096,O00708,P013,Defective product,109.65,2026-12-10,Approved
+RET00097,O00710,P028,Defective product,30.6,2026-12-11,Refunded
+RET00098,O00718,P016,Defective product,88.2,2026-12-08,Approved
+RET00099,O00722,P014,Damaged in transit,102.6,2025-07-04,Refunded
+RET00100,O00730,P011,Changed mind,108.8,2026-11-20,Refunded
+RET00101,O00731,P011,Size or fit issue,48.0,2026-12-13,Approved
+RET00102,O00751,P017,Defective product,75.65,2025-12-01,Refunded
+RET00103,O00756,P022,Not as described,41.8,2026-08-23,Refunded
+RET00104,O00758,P017,Defective product,89.0,2026-09-26,Refunded
+RET00105,O00759,P004,Defective product,95.0,2026-09-27,Refunded
+RET00106,O00782,P037,Size or fit issue,145.0,2026-08-19,Refunded
+RET00107,O00790,P035,Late delivery,78.0,2026-05-07,Refunded
+RET00108,O00792,P028,Defective product,34.0,2026-03-15,Approved
+RET00109,O00796,P025,Size or fit issue,229.0,2026-09-20,Pending Inspection
+RET00110,O00800,P020,Damaged in transit,143.2,2026-08-30,Approved
+RET00111,O00825,P034,Defective product,159.0,2026-08-19,Pending Inspection
+RET00112,O00838,P035,Changed mind,66.3,2026-08-14,Refunded
+RET00113,O00841,P024,Size or fit issue,28.8,2025-06-08,Refunded
+RET00114,O00849,P018,Wrong item delivered,45.9,2026-11-15,Pending Inspection
+RET00115,O00851,P019,Not as described,276.0,2026-08-18,Approved
+RET00116,O00853,P018,Wrong item delivered,162.0,2026-10-13,Refunded
+RET00117,O00857,P010,Size or fit issue,142.8,2026-12-06,Pending Inspection
+RET00118,O00866,P039,Damaged in transit,36.0,2026-07-22,Refunded
+RET00119,O00897,P013,Size or fit issue,219.3,2026-06-11,Refunded
+RET00120,O00904,P017,Not as described,75.65,2025-11-11,Refunded
+RET00121,O00905,P025,Defective product,229.0,2026-08-30,Refunded
+RET00122,O00926,P031,Changed mind,95.2,2026-11-27,Refunded
+RET00123,O00941,P037,Defective product,130.5,2026-03-13,Refunded
+RET00124,O00953,P016,Not as described,78.4,2026-07-08,Refunded
+RET00125,O00954,P026,Size or fit issue,26.1,2026-07-22,Refunded
+RET00126,O00955,P024,Size or fit issue,32.0,2026-09-25,Pending Inspection
+RET00127,O00956,P035,Changed mind,70.2,2025-09-20,Pending Inspection
+RET00128,O00974,P024,Size or fit issue,32.0,2026-08-23,Refunded
+RET00129,O00977,P040,Wrong item delivered,44.0,2026-12-18,Refunded
+RET00130,O00991,P024,Late delivery,32.0,2026-09-08,Approved
+RET00131,O01003,P005,Size or fit issue,41.65,2025-06-18,Pending Inspection
+RET00132,O01008,P009,Late delivery,38.25,2026-11-15,Refunded
+RET00133,O01014,P026,Defective product,29.0,2025-09-28,Refunded
+RET00134,O01034,P030,Wrong item delivered,31.0,2026-11-14,Refunded
+RET00135,O01049,P013,Late delivery,116.1,2026-10-17,Refunded
+RET00136,O01050,P024,Size or fit issue,25.6,2026-11-21,Refunded
+RET00137,O01057,P008,Wrong item delivered,55.1,2026-09-04,Refunded
+RET00138,O01060,P031,Late delivery,112.0,2026-11-30,Refunded
+RET00139,O01070,P013,Defective product,219.3,2026-12-02,Pending Inspection
+RET00140,O01072,P022,Size or fit issue,39.6,2026-12-22,Refunded
+RET00141,O01073,P012,Damaged in transit,19.5,2026-11-15,Refunded
+RET00142,O01076,P040,Size or fit issue,18.7,2026-06-11,Refunded
+RET00143,O01077,P015,Wrong item delivered,52.0,2026-07-11,Refunded
+RET00144,O01088,P044,Wrong item delivered,153.9,2026-10-20,Refunded
+RET00145,O01097,P013,Late delivery,129.0,2026-08-14,Refunded
+RET00146,O01118,P022,Late delivery,35.2,2026-11-17,Refunded
+RET00147,O01132,P014,Defective product,114.0,2026-12-19,Refunded
+RET00148,O01154,P016,Changed mind,98.0,2026-10-09,Approved
+RET00149,O01172,P032,Changed mind,24.0,2026-08-24,Approved
+RET00150,O01190,P035,Late delivery,70.2,2026-05-13,Refunded
+RET00151,O01193,P036,Damaged in transit,26.6,2025-10-28,Refunded
+RET00152,O01199,P020,Damaged in transit,152.15,2026-12-15,Approved
+RET00153,O01204,P024,Damaged in transit,27.2,2026-06-22,Refunded
+RET00154,O01205,P029,Wrong item delivered,74.8,2026-07-17,Refunded
+RET00155,O01211,P011,Damaged in transit,64.0,2026-02-13,Refunded
+RET00156,O01224,P017,Not as described,75.65,2026-05-06,Refunded
+RET00157,O01226,P032,Damaged in transit,24.0,2026-08-04,Refunded
+RET00158,O01227,P016,Not as described,78.4,2026-09-27,Refunded
+RET00159,O01230,P032,Late delivery,40.8,2026-11-12,Refunded
+RET00160,O01234,P037,Size or fit issue,137.75,2026-08-16,Refunded
+RET00161,O01237,P037,Not as described,275.5,2026-05-01,Refunded
+RET00162,O01250,P040,Not as described,18.7,2026-11-28,Pending Inspection
+RET00163,O01251,P042,Changed mind,68.85,2026-12-06,Refunded
+RET00164,O01266,P042,Not as described,24.3,2026-10-14,Pending Inspection
+RET00165,O01269,P005,Wrong item delivered,39.2,2026-12-02,Approved
+RET00166,O01282,P022,Late delivery,44.0,2026-09-27,Refunded
+RET00167,O01285,P028,Defective product,57.8,2025-11-08,Refunded
+RET00168,O01292,P039,Defective product,36.0,2026-11-23,Pending Inspection
+RET00169,O01297,P012,Size or fit issue,26.0,2026-03-11,Refunded
+RET00170,O01328,P023,Not as described,35.7,2025-02-11,Refunded
+RET00171,O01333,P028,Not as described,34.0,2026-12-01,Refunded
+RET00172,O01334,P035,Size or fit issue,74.1,2026-09-06,Pending Inspection
+RET00173,O01336,P004,Late delivery,80.75,2026-09-05,Pending Inspection
+RET00174,O01339,P018,Late delivery,54.0,2026-08-10,Pending Inspection
+RET00175,O01340,P037,Size or fit issue,137.75,2026-01-23,Refunded
+RET00176,O01343,P037,Late delivery,108.75,2026-12-22,Refunded
+RET00177,O01352,P034,Changed mind,135.15,2026-11-19,Refunded
+RET00178,O01368,P041,Wrong item delivered,46.0,2026-10-02,Approved
+RET00179,O01370,P023,Wrong item delivered,37.8,2026-10-30,Pending Inspection
+RET00180,O01396,P025,Defective product,229.0,2026-09-27,Refunded
+RET00181,O01401,P044,Defective product,54.0,2026-10-26,Refunded
+RET00182,O01406,P002,Size or fit issue,119.0,2026-07-05,Approved
+RET00183,O01408,P008,Wrong item delivered,130.5,2026-10-25,Refunded
+RET00184,O01421,P013,Defective product,129.0,2026-04-11,Refunded
+RET00185,O01427,P012,Late delivery,46.8,2026-10-29,Refunded
+RET00186,O01430,P042,Late delivery,54.0,2026-12-21,Refunded
+RET00187,O01435,P009,Late delivery,40.5,2026-12-22,Refunded
+RET00188,O01436,P032,Changed mind,21.6,2026-12-01,Refunded
+RET00189,O01442,P013,Defective product,245.1,2026-11-25,Approved
+RET00190,O01456,P019,Late delivery,124.2,2026-09-25,Pending Inspection
+RET00191,O01458,P019,Defective product,117.3,2026-12-22,Refunded
+RET00192,O01459,P039,Changed mind,36.0,2026-12-22,Refunded
+RET00193,O01469,P009,Defective product,42.75,2026-05-31,Refunded
+RET00194,O01470,P016,Size or fit issue,98.0,2026-06-19,Refunded
+RET00195,O01498,P037,Size or fit issue,123.25,2026-01-09,Refunded
+RET00196,O01501,P017,Defective product,71.2,2026-09-05,Approved
+RET00197,O01506,P010,Defective product,84.0,2026-09-10,Pending Inspection
+RET00198,O01507,P006,Late delivery,123.75,2026-12-05,Pending Inspection
+RET00199,O01510,P013,Late delivery,129.0,2026-10-27,Pending Inspection
+RET00200,O01512,P039,Not as described,72.0,2026-07-23,Refunded
+RET00201,O01517,P005,Damaged in transit,36.75,2026-10-18,Approved
+RET00202,O01525,P010,Late delivery,142.8,2026-12-03,Pending Inspection
+RET00203,O01528,P006,Changed mind,165.0,2026-06-26,Refunded
+RET00204,O01529,P044,Not as described,43.2,2026-07-15,Refunded
+RET00205,O01541,P039,Damaged in transit,32.4,2026-07-02,Refunded
+RET00206,O01552,P031,Size or fit issue,53.2,2025-09-06,Refunded
+RET00207,O01558,P025,Size or fit issue,229.0,2026-12-22,Refunded
+RET00208,O01559,P031,Late delivery,112.0,2025-12-13,Refunded
+RET00209,O01566,P044,Not as described,153.9,2026-08-17,Refunded
+RET00210,O01573,P029,Late delivery,88.0,2026-12-22,Refunded
+RET00211,O01577,P007,Defective product,51.75,2026-11-15,Refunded
+RET00212,O01591,P018,Wrong item delivered,102.6,2026-09-26,Refunded
+RET00213,O01596,P040,Wrong item delivered,22.0,2026-09-04,Refunded
+RET00214,O01598,P015,Wrong item delivered,44.2,2026-11-09,Refunded
+RET00215,O01603,P038,Size or fit issue,26.35,2026-12-22,Refunded
+RET00216,O01606,P012,Damaged in transit,20.8,2026-05-25,Approved
+RET00217,O01609,P041,Late delivery,87.4,2026-11-27,Refunded
+RET00218,O01611,P013,Size or fit issue,129.0,2025-09-14,Refunded
+RET00219,O01619,P006,Size or fit issue,330.0,2026-07-14,Refunded
+RET00220,O01624,P028,Defective product,136.0,2026-10-09,Refunded
+RET00221,O01629,P038,Size or fit issue,62.0,2026-06-17,Refunded
+RET00222,O01630,P027,Wrong item delivered,38.0,2026-01-10,Refunded
+RET00223,O01660,P010,Defective product,84.0,2026-07-17,Refunded
+RET00224,O01668,P015,Size or fit issue,88.4,2026-08-11,Refunded
+RET00225,O01705,P005,Late delivery,36.75,2026-10-22,Refunded
+RET00226,O01708,P016,Not as described,98.0,2026-07-31,Pending Inspection
+RET00227,O01711,P012,Defective product,23.4,2026-07-09,Pending Inspection
+RET00228,O01714,P032,Size or fit issue,21.6,2026-12-22,Refunded
+RET00229,O01729,P004,Damaged in transit,71.25,2025-11-27,Refunded
+RET00230,O01731,P027,Not as described,76.0,2026-03-13,Approved
+RET00231,O01736,P007,Not as described,69.0,2026-07-13,Refunded
+RET00232,O01738,P009,Late delivery,40.5,2026-10-24,Refunded
+RET00233,O01740,P037,Size or fit issue,145.0,2026-12-04,Refunded
+RET00234,O01744,P015,Defective product,140.4,2026-12-22,Refunded
+RET00235,O01751,P027,Damaged in transit,38.0,2025-07-31,Refunded
+RET00236,O01752,P035,Damaged in transit,74.1,2025-08-08,Refunded
+RET00237,O01763,P011,Damaged in transit,192.0,2026-07-03,Refunded
+RET00238,O01769,P006,Not as described,140.25,2025-12-11,Approved
+RET00239,O01772,P042,Changed mind,27.0,2026-08-08,Refunded
+RET00240,O01812,P008,Size or fit issue,49.3,2026-12-22,Refunded
+RET00241,O01817,P012,Size or fit issue,23.4,2026-12-07,Refunded
+RET00242,O01823,P007,Late delivery,69.0,2026-11-08,Refunded
+RET00243,O01826,P011,Wrong item delivered,128.0,2026-06-05,Refunded
+RET00244,O01830,P036,Wrong item delivered,23.8,2026-11-13,Approved
+RET00245,O01834,P008,Size or fit issue,52.2,2026-06-06,Refunded
+RET00246,O01835,P036,Late delivery,84.0,2026-07-21,Refunded
+RET00247,O01836,P020,Wrong item delivered,179.0,2026-10-22,Refunded
+RET00248,O01839,P011,Wrong item delivered,54.4,2026-12-22,Refunded
+RET00249,O01840,P013,Not as described,129.0,2026-12-16,Refunded
+RET00250,O01852,P038,Late delivery,31.0,2026-04-27,Refunded
+RET00251,O01859,P033,Not as described,93.6,2026-06-30,Refunded
+RET00252,O01863,P014,Not as described,193.8,2026-01-28,Refunded
+RET00253,O01871,P034,Defective product,254.4,2026-07-25,Refunded
+RET00254,O01872,P035,Changed mind,66.3,2026-09-04,Refunded
+RET00255,O01878,P017,Not as described,213.6,2026-11-08,Refunded
+RET00256,O01880,P017,Defective product,213.6,2026-11-16,Refunded
+RET00257,O01926,P012,Wrong item delivered,52.0,2026-09-16,Refunded
+RET00258,O01927,P022,Late delivery,44.0,2026-09-17,Refunded
+RET00259,O01933,P033,Changed mind,39.0,2026-02-12,Refunded
+RET00260,O01938,P015,Defective product,52.0,2025-07-03,Refunded
+RET00261,O01966,P030,Not as described,23.25,2026-10-18,Refunded
+RET00262,O01969,P037,Late delivery,130.5,2026-07-17,Refunded
+RET00263,O01985,P007,Size or fit issue,65.55,2026-07-22,Refunded
+RET00264,O02037,P008,Changed mind,55.1,2026-06-28,Pending Inspection
+RET00265,O02063,P027,Damaged in transit,28.5,2026-10-19,Refunded
+RET00266,O02074,P020,Not as described,161.1,2025-12-28,Refunded
+RET00267,O02082,P033,Size or fit issue,31.2,2026-03-17,Refunded
+RET00268,O02085,P031,Not as described,56.0,2026-09-04,Approved
+RET00269,O02092,P026,Changed mind,52.2,2026-09-16,Pending Inspection
+RET00270,O02094,P043,Not as described,62.0,2026-07-10,Refunded
+RET00271,O02096,P042,Late delivery,27.0,2026-08-16,Refunded
+RET00272,O02114,P035,Size or fit issue,62.4,2026-03-30,Refunded
+RET00273,O02115,P009,Late delivery,45.0,2026-07-16,Refunded
+RET00274,O02126,P012,Not as described,39.0,2026-12-22,Refunded
+RET00275,O02128,P032,Late delivery,48.0,2026-05-18,Approved
+RET00276,O02140,P002,Wrong item delivered,190.4,2026-08-27,Refunded
+RET00277,O02143,P043,Defective product,124.0,2026-12-07,Approved
+RET00278,O02145,P034,Not as described,318.0,2026-06-03,Refunded
+RET00279,O02147,P013,Size or fit issue,232.2,2026-09-15,Refunded
+RET00280,O02148,P022,Late delivery,44.0,2026-10-13,Refunded
+RET00281,O02152,P009,Late delivery,40.5,2026-11-05,Refunded
+RET00282,O02157,P015,Size or fit issue,46.8,2026-11-01,Approved
+RET00283,O02177,P035,Late delivery,78.0,2025-05-03,Refunded
+RET00284,O02189,P034,Wrong item delivered,159.0,2026-07-15,Refunded
+RET00285,O02192,P038,Damaged in transit,49.6,2026-08-05,Refunded
+RET00286,O02196,P040,Late delivery,44.0,2026-08-17,Refunded
+RET00287,O02197,P027,Defective product,36.1,2026-10-16,Refunded
+RET00288,O02199,P036,Late delivery,23.8,2026-01-05,Pending Inspection
+RET00289,O02201,P044,Not as described,43.2,2026-07-27,Pending Inspection
+RET00290,O02214,P044,Late delivery,40.5,2026-10-13,Pending Inspection
+RET00291,O02215,P032,Not as described,24.0,2026-10-31,Refunded
+RET00292,O02216,P005,Wrong item delivered,44.1,2026-11-08,Refunded
+RET00293,O02224,P017,Not as described,89.0,2026-09-12,Pending Inspection
+RET00294,O02233,P007,Damaged in transit,58.65,2026-12-04,Refunded
+RET00295,O02242,P033,Not as described,62.4,2026-04-23,Refunded
+RET00296,O02243,P003,Late delivery,279.2,2026-09-28,Refunded
+RET00297,O02247,P005,Wrong item delivered,41.65,2026-12-16,Refunded
+RET00298,O02248,P014,Defective product,171.0,2026-12-22,Refunded
+RET00299,O02254,P011,Late delivery,64.0,2026-12-09,Refunded
+RET00300,O02271,P003,Wrong item delivered,349.0,2026-09-13,Approved
+RET00301,O02291,P021,Defective product,298.0,2026-11-08,Refunded
+RET00302,O02299,P037,Not as described,391.5,2026-10-10,Refunded
+RET00303,O02300,P034,Size or fit issue,135.15,2026-12-12,Refunded
+RET00304,O02301,P001,Defective product,189.0,2026-12-21,Refunded
+RET00305,O02307,P037,Not as described,145.0,2025-09-28,Refunded
+RET00306,O02320,P020,Late delivery,179.0,2026-08-06,Pending Inspection
+RET00307,O02335,P029,Late delivery,74.8,2026-10-20,Refunded
+RET00308,O02361,P029,Late delivery,88.0,2026-05-09,Refunded
+RET00309,O02366,P036,Late delivery,28.0,2026-06-09,Pending Inspection
+RET00310,O02368,P030,Changed mind,24.8,2026-09-20,Refunded
+RET00311,O02369,P001,Damaged in transit,160.65,2026-10-26,Refunded
+RET00312,O02371,P031,Not as described,159.6,2026-11-09,Refunded
+RET00313,O02402,P005,Wrong item delivered,49.0,2026-11-24,Refunded
+RET00314,O02419,P037,Late delivery,391.5,2026-05-28,Refunded
+RET00315,O02420,P036,Changed mind,28.0,2026-06-23,Refunded
+RET00316,O02425,P037,Defective product,145.0,2026-03-03,Refunded
+RET00317,O02427,P017,Not as described,226.95,2026-09-06,Refunded
+RET00318,O02444,P037,Not as described,145.0,2026-12-16,Approved
+RET00319,O02449,P014,Late delivery,96.9,2026-01-02,Refunded
+RET00320,O02454,P034,Damaged in transit,143.1,2026-12-22,Refunded
+RET00321,O02480,P037,Size or fit issue,123.25,2026-01-27,Pending Inspection
+RET00322,O02492,P012,Late delivery,22.1,2025-08-07,Refunded
+RET00323,O02497,P037,Not as described,275.5,2026-11-27,Refunded
+RET00324,O02501,P033,Wrong item delivered,39.0,2026-09-18,Refunded
+RET00325,O02504,P037,Size or fit issue,290.0,2026-04-23,Approved
+RET00326,O02510,P017,Size or fit issue,75.65,2026-10-22,Refunded
+RET00327,O02517,P011,Damaged in transit,54.4,2026-05-19,Refunded
+RET00328,O02520,P036,Defective product,44.8,2026-05-13,Refunded
+RET00329,O02524,P037,Size or fit issue,108.75,2026-11-03,Refunded
+RET00330,O02525,P036,Changed mind,23.8,2026-10-14,Refunded
+RET00331,O02526,P044,Wrong item delivered,108.0,2026-10-13,Refunded
+RET00332,O02528,P039,Late delivery,32.4,2026-10-07,Refunded
+RET00333,O02529,P036,Late delivery,25.2,2026-10-27,Refunded
+RET00334,O02538,P025,Defective product,206.1,2026-12-12,Refunded
+RET00335,O02539,P013,Not as described,258.0,2025-06-09,Refunded
+RET00336,O02553,P027,Size or fit issue,76.0,2026-03-05,Refunded
+RET00337,O02564,P028,Wrong item delivered,28.9,2026-06-16,Refunded
+RET00338,O02573,P041,Damaged in transit,46.0,2025-04-18,Refunded
+RET00339,O02576,P034,Late delivery,318.0,2025-08-22,Refunded
+RET00340,O02598,P032,Not as described,19.2,2026-07-02,Refunded
+RET00341,O02603,P033,Defective product,66.3,2026-12-22,Refunded
+RET00342,O02606,P012,Defective product,19.5,2026-10-13,Refunded
+RET00343,O02611,P002,Size or fit issue,119.0,2025-08-08,Approved
+RET00344,O02612,P012,Late delivery,41.6,2025-10-08,Refunded
+RET00345,O02613,P013,Defective product,122.55,2026-09-25,Refunded
+RET00346,O02623,P010,Not as described,84.0,2026-10-20,Pending Inspection
+RET00347,O02631,P025,Defective product,217.55,2026-04-13,Refunded
+RET00348,O02637,P013,Defective product,122.55,2026-07-24,Refunded
+RET00349,O02639,P024,Not as described,32.0,2026-09-24,Refunded
+RET00350,O02641,P006,Wrong item delivered,165.0,2026-09-06,Refunded
+RET00351,O02646,P039,Wrong item delivered,32.4,2026-10-02,Approved
+RET00352,O02659,P027,Changed mind,64.6,2026-09-08,Approved
+RET00353,O02667,P039,Wrong item delivered,36.0,2026-09-11,Refunded
+RET00354,O02668,P031,Late delivery,95.2,2026-10-16,Refunded
+RET00355,O02670,P006,Damaged in transit,264.0,2026-10-19,Refunded
+RET00356,O02685,P042,Damaged in transit,21.6,2026-09-18,Pending Inspection
+RET00357,O02705,P039,Defective product,27.0,2026-10-25,Approved
+RET00358,O02707,P010,Wrong item delivered,71.4,2026-12-22,Refunded
+RET00359,O02710,P009,Changed mind,40.5,2026-12-16,Refunded
+RET00360,O02711,P037,Not as described,217.5,2026-12-22,Refunded
+RET00361,O02712,P022,Changed mind,74.8,2026-11-13,Refunded
+RET00362,O02713,P027,Late delivery,34.2,2026-12-22,Refunded
+RET00363,O02717,P013,Size or fit issue,96.75,2026-12-22,Refunded
+RET00364,O02727,P025,Late delivery,194.65,2026-06-21,Refunded
+RET00365,O02738,P015,Late delivery,52.0,2026-08-18,Refunded
+RET00366,O02740,P011,Defective product,64.0,2026-12-11,Refunded
+RET00367,O02745,P017,Defective product,71.2,2026-08-04,Refunded
+RET00368,O02751,P041,Wrong item delivered,46.0,2026-09-14,Pending Inspection
+RET00369,O02755,P034,Late delivery,159.0,2026-09-30,Refunded
+RET00370,O02759,P026,Not as described,52.2,2026-10-16,Refunded
+RET00371,O02761,P030,Changed mind,24.8,2026-07-20,Refunded
+RET00372,O02762,P042,Size or fit issue,27.0,2026-08-30,Refunded
+RET00373,O02783,P011,Late delivery,64.0,2026-11-23,Refunded
+RET00374,O02786,P018,Late delivery,48.6,2026-04-07,Refunded
+RET00375,O02791,P013,Not as described,122.55,2025-08-01,Refunded
+RET00376,O02804,P003,Size or fit issue,785.25,2025-12-28,Refunded
+RET00377,O02806,P041,Changed mind,39.1,2026-11-09,Approved
+RET00378,O02814,P040,Damaged in transit,19.8,2026-12-22,Refunded
+RET00379,O02818,P041,Late delivery,138.0,2026-12-22,Refunded
+RET00380,O02820,P027,Late delivery,38.0,2026-09-06,Approved
+RET00381,O02822,P027,Size or fit issue,38.0,2026-05-02,Refunded
+RET00382,O02846,P013,Size or fit issue,129.0,2026-09-26,Pending Inspection
+RET00383,O02864,P004,Changed mind,242.25,2026-06-22,Refunded
+RET00384,O02875,P041,Damaged in transit,43.7,2026-11-30,Refunded
+RET00385,O02887,P031,Size or fit issue,42.0,2026-12-07,Approved
+RET00386,O02900,P039,Late delivery,36.0,2026-01-08,Approved
+RET00387,O02908,P037,Defective product,369.75,2026-12-09,Pending Inspection
+RET00388,O02915,P006,Wrong item delivered,132.0,2026-07-21,Pending Inspection
+RET00389,O02917,P043,Wrong item delivered,62.0,2026-11-10,Refunded
+RET00390,O02921,P027,Wrong item delivered,114.0,2025-09-18,Refunded
+RET00391,O02922,P017,Late delivery,178.0,2025-10-13,Pending Inspection
+RET00392,O02934,P042,Size or fit issue,24.3,2026-12-22,Refunded
+RET00393,O02942,P022,Wrong item delivered,37.4,2026-11-24,Pending Inspection
+RET00394,O02945,P024,Late delivery,86.4,2026-12-21,Refunded
+RET00395,O02977,P025,Late delivery,458.0,2026-02-01,Refunded
+RET00396,O02980,P025,Size or fit issue,194.65,2026-11-08,Refunded
+RET00397,O03001,P024,Damaged in transit,64.0,2026-12-04,Refunded
+RET00398,O03006,P012,Wrong item delivered,22.1,2026-08-18,Refunded
+RET00399,O03020,P017,Not as described,71.2,2026-11-07,Refunded
+RET00400,O03030,P031,Wrong item delivered,89.6,2026-06-30,Pending Inspection
+RET00401,O03038,P033,Late delivery,35.1,2026-08-23,Refunded
+RET00402,O03041,P006,Late delivery,165.0,2026-10-19,Refunded
+RET00403,O03045,P026,Size or fit issue,29.0,2026-09-16,Refunded
+RET00404,O03051,P035,Wrong item delivered,78.0,2026-10-06,Refunded
+RET00405,O03055,P020,Size or fit issue,179.0,2025-10-07,Refunded
+RET00406,O03095,P013,Not as described,129.0,2026-03-07,Refunded
+RET00407,O03112,P030,Wrong item delivered,52.7,2026-11-30,Refunded
+RET00408,O03119,P023,Wrong item delivered,42.0,2026-11-14,Refunded
+RET00409,O03123,P011,Late delivery,57.6,2026-07-12,Refunded
+RET00410,O03124,P029,Late delivery,176.0,2026-08-29,Refunded
+RET00411,O03126,P015,Late delivery,52.0,2026-09-10,Refunded
+RET00412,O03135,P011,Size or fit issue,51.2,2026-05-30,Refunded
+RET00413,O03141,P013,Not as described,290.25,2026-11-15,Refunded
+RET00414,O03147,P005,Late delivery,73.5,2026-10-21,Refunded
+RET00415,O03148,P012,Not as described,26.0,2026-04-19,Approved
+RET00416,O03150,P040,Late delivery,44.0,2026-10-04,Refunded
+RET00417,O03151,P028,Late delivery,57.8,2026-11-08,Approved
+RET00418,O03154,P025,Defective product,194.65,2026-11-18,Pending Inspection
+RET00419,O03163,P007,Late delivery,69.0,2026-09-04,Refunded
+RET00420,O03166,P002,Changed mind,119.0,2026-09-17,Refunded
+RET00421,O03182,P012,Changed mind,26.0,2026-08-03,Refunded
+RET00422,O03184,P004,Not as described,95.0,2026-11-08,Refunded
+RET00423,O03195,P026,Damaged in transit,24.65,2026-11-29,Refunded
+RET00424,O03199,P013,Defective product,129.0,2026-09-19,Approved
+RET00425,O03202,P024,Late delivery,27.2,2026-11-28,Approved
+RET00426,O03204,P007,Changed mind,69.0,2026-05-29,Refunded
+RET00427,O03206,P017,Not as described,200.25,2026-12-02,Refunded
+RET00428,O03214,P036,Late delivery,21.0,2025-12-14,Refunded
+RET00429,O03215,P013,Defective product,129.0,2025-12-26,Pending Inspection
+RET00430,O03220,P011,Damaged in transit,121.6,2026-05-20,Refunded
+RET00431,O03228,P039,Wrong item delivered,36.0,2026-09-19,Approved
+RET00432,O03239,P022,Late delivery,33.0,2026-12-12,Refunded
+RET00433,O03241,P021,Damaged in transit,298.0,2026-11-29,Refunded
+RET00434,O03244,P022,Not as described,41.8,2026-07-25,Refunded
+RET00435,O03252,P005,Wrong item delivered,147.0,2026-06-15,Refunded
+RET00436,O03268,P021,Late delivery,119.2,2026-08-06,Refunded
+RET00437,O03270,P019,Size or fit issue,138.0,2026-06-19,Refunded
+RET00438,O03271,P001,Wrong item delivered,321.3,2026-08-30,Refunded
+RET00439,O03272,P021,Damaged in transit,149.0,2026-08-26,Approved
+RET00440,O03283,P031,Defective product,47.6,2026-05-19,Pending Inspection
+RET00441,O03305,P028,Defective product,30.6,2026-07-07,Refunded
+RET00442,O03306,P015,Late delivery,52.0,2026-08-09,Refunded
+RET00443,O03307,P031,Defective product,95.2,2025-12-20,Refunded
+RET00444,O03323,P031,Late delivery,224.0,2026-07-29,Refunded
+RET00445,O03339,P028,Size or fit issue,34.0,2026-11-25,Refunded
+RET00446,O03341,P028,Size or fit issue,68.0,2026-06-09,Refunded
+RET00447,O03342,P007,Late delivery,69.0,2026-06-25,Refunded
+RET00448,O03347,P032,Late delivery,40.8,2026-11-04,Refunded
+RET00449,O03363,P005,Changed mind,49.0,2026-12-15,Approved
+RET00450,O03368,P022,Late delivery,39.6,2026-12-22,Approved
+RET00451,O03412,P036,Late delivery,28.0,2025-10-28,Refunded
+RET00452,O03419,P021,Changed mind,119.2,2026-11-15,Refunded
+RET00453,O03420,P023,Late delivery,42.0,2026-11-16,Approved
+RET00454,O03426,P012,Size or fit issue,23.4,2026-12-11,Refunded
+RET00455,O03427,P014,Late delivery,193.8,2026-12-20,Refunded
+RET00456,O03430,P041,Size or fit issue,87.4,2025-10-14,Pending Inspection
+RET00457,O03438,P021,Late delivery,134.1,2025-12-12,Approved
+RET00458,O03452,P032,Damaged in transit,48.0,2026-06-27,Refunded
+RET00459,O03473,P029,Late delivery,149.6,2025-11-13,Refunded
+RET00460,O03477,P044,Not as described,54.0,2025-12-22,Refunded
+RET00461,O03479,P030,Not as described,26.35,2026-02-09,Refunded
+RET00462,O03487,P020,Damaged in transit,286.4,2026-02-10,Refunded
+RET00463,O03498,P023,Late delivery,107.1,2026-11-02,Pending Inspection
+RET00464,O03522,P025,Size or fit issue,389.3,2026-10-17,Refunded
+RET00465,O03523,P025,Size or fit issue,183.2,2025-03-01,Approved
+RET00466,O03546,P011,Damaged in transit,121.6,2026-12-10,Refunded
+RET00467,O03547,P011,Wrong item delivered,121.6,2026-09-04,Approved
+RET00468,O03554,P013,Size or fit issue,129.0,2026-08-22,Approved
+RET00469,O03580,P025,Size or fit issue,194.65,2025-07-19,Refunded
+RET00470,O03585,P005,Late delivery,147.0,2026-06-04,Refunded
+RET00471,O03592,P033,Damaged in transit,39.0,2026-12-02,Refunded
+RET00472,O03597,P036,Damaged in transit,25.2,2026-10-18,Approved
+RET00473,O03603,P003,Changed mind,349.0,2026-08-10,Pending Inspection
+RET00474,O03608,P031,Damaged in transit,56.0,2026-06-20,Refunded
+RET00475,O03622,P035,Late delivery,156.0,2025-07-11,Refunded
+RET00476,O03628,P026,Not as described,29.0,2026-01-06,Refunded
+RET00477,O03647,P014,Size or fit issue,96.9,2026-10-14,Refunded
+RET00478,O03658,P011,Late delivery,115.2,2025-12-08,Refunded
+RET00479,O03676,P013,Defective product,116.1,2025-10-18,Pending Inspection
+RET00480,O03678,P017,Not as described,178.0,2026-01-02,Refunded
+RET00481,O03696,P023,Late delivery,35.7,2025-07-20,Refunded
+RET00482,O03702,P036,Defective product,56.0,2026-11-26,Refunded
+RET00483,O03706,P001,Late delivery,170.1,2026-10-23,Refunded
+RET00484,O03707,P015,Wrong item delivered,49.4,2026-10-27,Refunded
+RET00485,O03712,P043,Not as described,62.0,2026-04-06,Refunded
+RET00486,O03713,P028,Damaged in transit,34.0,2026-04-29,Refunded
+RET00487,O03742,P012,Damaged in transit,26.0,2025-10-03,Refunded
+RET00488,O03749,P013,Not as described,96.75,2025-10-25,Pending Inspection
+RET00489,O03756,P037,Not as described,145.0,2026-10-13,Refunded
+RET00490,O03761,P001,Late delivery,189.0,2026-05-06,Approved
+RET00491,O03771,P038,Late delivery,93.0,2026-05-09,Refunded
+RET00492,O03774,P036,Defective product,22.4,2026-08-21,Refunded
+RET00493,O03775,P033,Damaged in transit,39.0,2026-10-18,Refunded
+RET00494,O03776,P018,Not as described,45.9,2026-12-01,Refunded
+RET00495,O03779,P008,Size or fit issue,49.3,2026-07-01,Pending Inspection
+RET00496,O03780,P037,Defective product,130.5,2026-08-24,Refunded
+RET00497,O03782,P041,Late delivery,39.1,2026-03-20,Refunded
+RET00498,O03786,P025,Not as described,458.0,2026-09-09,Refunded
+RET00499,O03792,P019,Wrong item delivered,276.0,2026-05-27,Refunded
+RET00500,O03811,P037,Defective product,246.5,2026-12-08,Refunded
+RET00501,O03814,P013,Size or fit issue,129.0,2025-11-15,Approved
+RET00502,O03822,P005,Size or fit issue,49.0,2026-10-03,Pending Inspection
+RET00503,O03828,P006,Changed mind,165.0,2026-09-05,Refunded
+RET00504,O03840,P006,Late delivery,140.25,2026-01-11,Refunded
+RET00505,O03842,P031,Damaged in transit,89.6,2026-12-15,Refunded
+RET00506,O03843,P012,Defective product,26.0,2026-12-16,Approved
+RET00507,O03847,P029,Wrong item delivered,176.0,2026-09-29,Refunded
+RET00508,O03848,P040,Late delivery,22.0,2026-09-27,Refunded
+RET00509,O03857,P021,Size or fit issue,223.5,2026-12-22,Refunded
+RET00510,O03865,P023,Defective product,84.0,2026-02-04,Refunded
+RET00511,O03881,P043,Wrong item delivered,55.8,2026-12-19,Refunded
+RET00512,O03885,P031,Late delivery,112.0,2026-10-29,Refunded
+RET00513,O03886,P013,Late delivery,129.0,2026-08-08,Refunded
+RET00514,O03897,P041,Late delivery,39.1,2026-12-22,Refunded
+RET00515,O03905,P027,Changed mind,30.4,2025-11-08,Refunded
+RET00516,O03936,P037,Defective product,145.0,2026-08-16,Refunded
+RET00517,O03950,P022,Late delivery,44.0,2026-07-26,Refunded
+RET00518,O03951,P025,Size or fit issue,458.0,2026-08-08,Approved
+RET00519,O03957,P025,Not as described,206.1,2026-12-22,Refunded
+RET00520,O03958,P028,Changed mind,34.0,2026-07-22,Refunded
+RET00521,O03960,P041,Size or fit issue,43.7,2026-08-17,Refunded
+RET00522,O03971,P026,Late delivery,29.0,2026-07-16,Refunded
+RET00523,O03975,P030,Size or fit issue,31.0,2025-04-13,Pending Inspection
+RET00524,O03980,P011,Damaged in transit,64.0,2026-09-18,Pending Inspection
+RET00525,O03983,P028,Late delivery,34.0,2026-04-04,Refunded
+RET00526,O03991,P009,Changed mind,76.5,2026-12-01,Refunded
+RET00527,O04039,P042,Late delivery,24.3,2026-10-21,Pending Inspection
+RET00528,O04050,P044,Wrong item delivered,108.0,2026-11-11,Refunded
+RET00529,O04056,P030,Damaged in transit,31.0,2026-11-03,Refunded
+RET00530,O04064,P032,Not as described,19.2,2026-06-25,Refunded
+RET00531,O04070,P023,Wrong item delivered,84.0,2026-09-26,Refunded
+RET00532,O04072,P007,Late delivery,207.0,2026-07-11,Refunded
+RET00533,O04075,P033,Late delivery,39.0,2025-08-14,Approved
+RET00534,O04077,P017,Size or fit issue,75.65,2026-11-26,Refunded
+RET00535,O04102,P027,Late delivery,38.0,2026-10-07,Refunded
+RET00536,O04114,P044,Size or fit issue,97.2,2026-11-02,Refunded
+RET00537,O04118,P004,Late delivery,95.0,2026-06-29,Refunded
+RET00538,O04122,P011,Defective product,64.0,2026-07-20,Refunded
+RET00539,O04130,P013,Size or fit issue,258.0,2026-11-29,Refunded
+RET00540,O04138,P005,Size or fit issue,98.0,2026-11-20,Refunded
+RET00541,O04142,P037,Not as described,123.25,2026-03-12,Refunded
+RET00542,O04147,P021,Late delivery,149.0,2026-04-26,Refunded
+RET00543,O04176,P044,Damaged in transit,86.4,2026-07-24,Refunded
+RET00544,O04206,P013,Late delivery,258.0,2026-12-22,Refunded
+RET00545,O04207,P038,Changed mind,26.35,2026-07-22,Refunded
+RET00546,O04224,P044,Size or fit issue,51.3,2025-11-28,Refunded
+RET00547,O04235,P018,Late delivery,81.0,2026-12-18,Refunded
+RET00548,O04236,P014,Wrong item delivered,114.0,2025-02-21,Refunded
+RET00549,O04238,P022,Defective product,44.0,2025-04-10,Refunded
+RET00550,O04252,P013,Size or fit issue,258.0,2025-10-19,Refunded
+RET00551,O04276,P032,Damaged in transit,24.0,2026-03-18,Approved
+RET00552,O04278,P037,Not as described,116.0,2026-09-29,Pending Inspection
+RET00553,O04295,P005,Defective product,41.65,2026-12-07,Refunded
+RET00554,O04304,P031,Wrong item delivered,47.6,2026-11-29,Refunded
+RET00555,O04305,P028,Damaged in transit,86.7,2026-12-22,Refunded
+RET00556,O04318,P034,Defective product,143.1,2026-05-10,Pending Inspection
+RET00557,O04320,P036,Changed mind,25.2,2026-11-05,Refunded
+RET00558,O04322,P028,Late delivery,25.5,2026-12-22,Refunded
+RET00559,O04328,P033,Size or fit issue,78.0,2026-06-24,Refunded
+RET00560,O04331,P011,Late delivery,172.8,2026-09-07,Refunded
+RET00561,O04337,P008,Changed mind,58.0,2026-07-17,Refunded
+RET00562,O04370,P013,Late delivery,206.4,2026-12-04,Refunded
+RET00563,O04380,P038,Late delivery,31.0,2026-08-28,Approved
+RET00564,O04385,P038,Not as described,31.0,2026-02-17,Refunded
+RET00565,O04389,P035,Size or fit issue,78.0,2026-05-22,Refunded
+RET00566,O04405,P039,Size or fit issue,32.4,2026-11-05,Refunded
+RET00567,O04426,P031,Defective product,56.0,2026-12-11,Approved
+RET00568,O04435,P032,Size or fit issue,24.0,2025-12-17,Approved
+RET00569,O04444,P033,Not as described,37.05,2026-02-14,Refunded
+RET00570,O04446,P037,Not as described,261.0,2026-04-12,Refunded
+RET00571,O04447,P025,Defective product,183.2,2026-05-06,Refunded
+RET00572,O04450,P037,Late delivery,261.0,2026-11-11,Refunded

@@ -1,0 +1,919 @@
+customer_id,full_name,email,region,city,age,gender,acquisition_channel,signup_date,loyalty_tier
+C0001,Vikram Rao,vikram.rao1@shoppulse.example,East,Bhubaneswar,23.0,Female,Organic Search,2025-06-03,Silver
+C0002,Manish Nair,manish.nair2@shoppulse.example,North,Delhi,41.0,Male,Social Media,2025-04-05,Silver
+C0003,Lucas Carter,lucas.carter3@shoppulse.example,North,Lucknow,20.0,Female,Paid Ads,2026-09-18,Bronze
+C0004,Pooja Menon,pooja.menon4@shoppulse.example,West,Surat,29.0,Male,Email Campaign,2025-06-12,Silver
+C0005,Sneha Nair,sneha.nair5@shoppulse.example,West,Pune,24.0,Female,Referral,2026-08-25,Bronze
+C0006,Deepak Collins,deepak.collins6@shoppulse.example,East,Kolkata,40.0,Male,Referral,2026-03-10,Platinum
+C0007,Tanvi Iyer,tanvi.iyer7@shoppulse.example,South,Hyderabad,43.0,Male,Paid Ads,2026-11-01,Bronze
+C0008,Noah Verma,noah.verma8@shoppulse.example,West,Ahmedabad,24.0,Female,Social Media,2026-01-18,Silver
+C0009,Siddharth Sharma,siddharth.sharma9@shoppulse.example,East,Patna,23.0,Female,Organic Search,2026-11-28,Bronze
+C0010,Lucas Gupta,lucas.gupta10@shoppulse.example,North,Lucknow,32.0,Male,Social Media,2026-11-13,Bronze
+C0011,Sophia Rao,sophia.rao11@shoppulse.example,South,Kochi,26.0,Male,Email Campaign,2026-10-30,Bronze
+C0012,Aditi Hayes,aditi.hayes12@shoppulse.example,South,Kochi,31.0,Male,Organic Search,2025-01-17,Gold
+C0013,Aditya Desai,aditya.desai13@shoppulse.example,North,Delhi,29.0,Male,Organic Search,2025-05-31,Bronze
+C0014,Ishita Lopez,ishita.lopez14@shoppulse.example,North,Chandigarh,36.0,Female,Social Media,2026-01-02,Bronze
+C0015,Liam Foster,liam.foster15@shoppulse.example,North,Delhi,37.0,Male,Referral,2026-08-07,Silver
+C0016,Ananya Verma,ananya.verma16@shoppulse.example,North,Jaipur,29.0,Male,Social Media,2025-06-23,Platinum
+C0017,Arjun Reed,arjun.reed17@shoppulse.example,North,Lucknow,25.0,Female,Organic Search,2026-11-19,Bronze
+C0018,Ethan Sharma,ethan.sharma18@shoppulse.example,Central,Bhopal,43.0,Male,Organic Search,2025-12-31,Silver
+C0019,Siddharth Rivera,siddharth.rivera19@shoppulse.example,North,Lucknow,25.0,Female,Organic Search,2026-08-24,Bronze
+C0020,Aria Lopez,aria.lopez20@shoppulse.example,North,Jaipur,39.0,Female,Organic Search,2026-06-18,Platinum
+C0021,Manish Nair,manish.nair21@shoppulse.example,North,Lucknow,38.0,Male,Paid Ads,2026-01-23,Bronze
+C0022,Sneha Joshi,sneha.joshi22@shoppulse.example,North,Delhi,35.0,Female,Referral,2025-04-23,Gold
+C0023,Daniel Reddy,daniel.reddy23@shoppulse.example,East,Patna,35.0,Female,Referral,2026-02-26,Silver
+C0024,Zain Carter,zain.carter24@shoppulse.example,North,Lucknow,35.0,Male,Organic Search,2025-08-05,Silver
+C0025,Vikram Sharma,vikram.sharma25@shoppulse.example,South,Bengaluru,33.0,Male,Organic Search,2026-07-07,Gold
+C0026,Vikram Chopra,vikram.chopra26@shoppulse.example,South,Hyderabad,38.0,Non-binary,Paid Ads,2025-05-25,Silver
+C0027,Marcus Sharma,marcus.sharma27@shoppulse.example,West,Ahmedabad,29.0,Female,Email Campaign,2025-07-20,Platinum
+C0028,Karthik Singh,karthik.singh28@shoppulse.example,South,Hyderabad,26.0,Male,Social Media,2026-01-08,Gold
+C0029,Nikhil Nair,nikhil.nair29@shoppulse.example,North,Lucknow,47.0,Male,Social Media,2026-08-17,Platinum
+C0030,Nikhil Rao,nikhil.rao30@shoppulse.example,West,Surat,42.0,Male,Referral,2025-08-15,Platinum
+C0031,Shruti Singh,shruti.singh31@shoppulse.example,  south ,Bengaluru,29.0,Female,Paid Ads,2025-10-26,Bronze
+C0032,Pooja Verma,pooja.verma32@shoppulse.example,South,Kochi,38.0,Non-binary,Email Campaign,2025-09-07,Silver
+C0033,Neha Foster,neha.foster33@shoppulse.example,North,Jaipur,40.0,Female,Social Media,2025-10-30,Silver
+C0034,Chloe Verma,chloe.verma34@shoppulse.example,South,Bengaluru,28.0,Female,Social Media,2026-11-01,Gold
+C0035,Aditya Desai,aditya.desai35@shoppulse.example,North,Chandigarh,31.0,Female,Paid Ads,2026-06-26,Gold
+C0036,Noah Kim,noah.kim36@shoppulse.example,West,Ahmedabad,22.0,Male,Email Campaign,2025-04-08,Platinum
+C0037,Nikhil Reddy,nikhil.reddy37@shoppulse.example,North,Lucknow,37.0,Non-binary,Paid Ads,2026-10-13,Bronze
+C0038,Divya Rivera,divya.rivera38@shoppulse.example,Central,Bhopal,39.0,Male,Organic Search,2026-05-02,Silver
+C0039,Ethan Malhotra,ethan.malhotra39@shoppulse.example,South,Bengaluru,34.0,Male,Email Campaign,2026-11-08,Bronze
+C0040,Ritu Bansal,ritu.bansal40@shoppulse.example,WEST,Ahmedabad,30.0,Female,Paid Ads,2025-08-18,Gold
+C0041,Deepak Joshi,deepak.joshi41@shoppulse.example,East,Guwahati,26.0,Female,Paid Ads,2025-05-06,Bronze
+C0042,Mia Carter,mia.carter42@shoppulse.example,South,Kochi,29.0,Male,Referral,2026-11-07,Silver
+C0043,Suresh Bennett,suresh.bennett43@shoppulse.example,North,Chandigarh,37.0,Female,Referral,2025-07-08,Gold
+C0044,Pooja Wright,pooja.wright44@shoppulse.example,East,Kolkata,33.0,Male,Paid Ads,2026-08-02,Bronze
+C0045,Deepak Lopez,deepak.lopez45@shoppulse.example,South,Hyderabad,37.0,Female,Referral,2026-08-09,Platinum
+C0046,Chloe Collins,chloe.collins46@shoppulse.example,North,Chandigarh,32.0,Male,Email Campaign,2026-01-16,Platinum
+C0047,Sophia Carter,sophia.carter47@shoppulse.example,Central,Raipur,32.0,Male,Referral,2026-04-27,Silver
+C0048,Sophia Morgan,sophia.morgan48@shoppulse.example,Central,Raipur,19.0,Male,Paid Ads,2026-03-16,Silver
+C0049,Emma Lopez,emma.lopez49@shoppulse.example,East,Guwahati,23.0,Female,Paid Ads,2026-09-01,Silver
+C0050,Ethan Gupta,ethan.gupta50@shoppulse.example,North,Chandigarh,24.0,Female,Paid Ads,2025-03-01,Gold
+C0051,Tanvi Collins,tanvi.collins51@shoppulse.example,South,Hyderabad,45.0,Male,Social Media,2026-05-22,Silver
+C0052,Lucas Rivera,lucas.rivera52@shoppulse.example,South,Chennai,40.0,Male,Paid Ads,2025-05-30,Silver
+C0053,Ethan Desai,ethan.desai53@shoppulse.example,South,Chennai,31.0,Male,Paid Ads,2026-01-14,Platinum
+C0054,Maya Mehta,maya.mehta54@shoppulse.example,Central,Indore,29.0,Female,Email Campaign,2026-09-17,Silver
+C0055,Nandini Mehta,nandini.mehta55@shoppulse.example,West,Pune,18.0,Female,Organic Search,2026-01-10,Silver
+C0056,Deepak Das,deepak.das56@shoppulse.example,West,Surat,35.0,Female,Organic Search,2026-04-24,Platinum
+C0057,Varun Desai,varun.desai57@shoppulse.example,West,Mumbai,19.0,Female,Social Media,2026-12-05,Bronze
+C0058,Arjun Wright,arjun.wright58@shoppulse.example,West,Pune,27.0,Male,Paid Ads,2025-06-13,Gold
+C0059,Leo Iyer,leo.iyer59@shoppulse.example,West,Pune,33.0,Male,Email Campaign,2026-01-26,Platinum
+C0060,Deepak Kim,deepak.kim60@shoppulse.example,Central,Bhopal,30.0,Female,Organic Search,2025-10-13,Silver
+C0061,Ritu Iyer,ritu.iyer61@shoppulse.example,West,Mumbai,34.0,Male,Paid Ads,2026-09-25,Silver
+C0062,Tanvi Sharma,tanvi.sharma62@shoppulse.example,West,Surat,45.0,Female,Organic Search,2026-11-07,Bronze
+C0063,Aria Das,aria.das63@shoppulse.example,East,Patna,36.0,Female,Paid Ads,2026-04-07,Bronze
+C0064,Pooja Gupta,pooja.gupta64@shoppulse.example,SOUTH,Kochi,21.0,Female,Organic Search,2026-09-12,Silver
+C0065,Olivia Carter,olivia.carter65@shoppulse.example,North,Chandigarh,24.0,Male,Paid Ads,2026-07-27,Gold
+C0066,Ishita Sharma,ishita.sharma66@shoppulse.example,East,Bhubaneswar,19.0,Male,Organic Search,2025-10-15,Silver
+C0067,Chloe Wright,chloe.wright67@shoppulse.example,East,Patna,30.0,Female,Paid Ads,2025-10-08,Platinum
+C0068,Pooja Bansal,pooja.bansal68@shoppulse.example,WEST,Ahmedabad,23.0,Female,Paid Ads,2025-01-25,Silver
+C0069,Chloe Collins,chloe.collins69@shoppulse.example,South,Chennai,40.0,Male,Organic Search,2025-05-27,Silver
+C0070,Chloe Joshi,chloe.joshi70@shoppulse.example,North,Lucknow,60.0,Female,Organic Search,2025-12-19,Silver
+C0071,Karthik Malhotra,karthik.malhotra71@shoppulse.example,South,Chennai,23.0,Female,Organic Search,2025-02-09,Platinum
+C0072,Ananya Kapoor,ananya.kapoor72@shoppulse.example,West,Pune,35.0,Male,Referral,2025-12-28,Silver
+C0073,Liam Wright,liam.wright73@shoppulse.example,SOUTH,Hyderabad,29.0,Male,Email Campaign,2026-04-06,Gold
+C0074,Aditi Lopez,aditi.lopez74@shoppulse.example,North,Delhi,31.0,Non-binary,Organic Search,2026-01-21,Bronze
+C0075,Divya Foster,divya.foster75@shoppulse.example,East,Bhubaneswar,34.0,Male,Social Media,2025-04-27,Silver
+C0076,Nandini Bansal,nandini.bansal76@shoppulse.example,East,Kolkata,23.0,Female,Referral,2026-08-17,Silver
+C0077,Sneha Rao,sneha.rao77@shoppulse.example,North,Delhi,28.0,Female,Organic Search,2026-09-08,Silver
+C0078,Rohan Desai,rohan.desai78@shoppulse.example,South,Chennai,35.0,Male,Referral,2026-05-11,Silver
+C0079,Elena Malhotra,elena.malhotra79@shoppulse.example,South,Hyderabad,34.0,Female,Referral,2025-07-05,Bronze
+C0080,Ritu Kapoor,ritu.kapoor80@shoppulse.example,South,Kochi,28.0,Male,Referral,2026-09-09,Silver
+C0081,Pranav Gupta,pranav.gupta81@shoppulse.example,East,Patna,23.0,Female,Social Media,2026-06-16,Silver
+C0082,Omar Patel,omar.patel82@shoppulse.example,Central,Nagpur,53.0,Male,Referral,2025-11-02,Silver
+C0083,Pranav Das,pranav.das83@shoppulse.example,North,Lucknow,40.0,Female,Referral,2025-04-25,Silver
+C0084,Tanvi Carter,tanvi.carter84@shoppulse.example,West,Pune,41.0,Male,Paid Ads,2026-04-16,Silver
+C0085,Sophia Reddy,sophia.reddy85@shoppulse.example,South,Chennai,31.0,Male,Organic Search,2026-05-04,Platinum
+C0086,Aarav Collins,aarav.collins86@shoppulse.example,South,Hyderabad,26.0,Male,Paid Ads,2026-05-29,Silver
+C0087,Kavya Das,kavya.das87@shoppulse.example,East,Guwahati,28.0,Non-binary,Paid Ads,2026-07-31,Silver
+C0088,Daniel Chopra,daniel.chopra88@shoppulse.example,West,Ahmedabad,20.0,Non-binary,Referral,2026-01-24,Silver
+C0089,Divya Collins,divya.collins89@shoppulse.example,Central,Bhopal,48.0,Female,Paid Ads,2025-03-13,Silver
+C0090,Liam Wright,liam.wright90@shoppulse.example,South,Hyderabad,31.0,Male,Paid Ads,2026-11-15,Bronze
+C0091,Ishita Foster,ishita.foster91@shoppulse.example,South,Chennai,45.0,Male,Social Media,2025-11-27,Gold
+C0092,Hannah Lopez,hannah.lopez92@shoppulse.example,West,Surat,29.0,Female,Paid Ads,2025-06-04,Silver
+C0093,Manish Malhotra,manish.malhotra93@shoppulse.example,Central,Bhopal,37.0,Female,Referral,2026-03-08,Gold
+C0094,Liam Rivera,liam.rivera94@shoppulse.example,South,Hyderabad,34.0,Female,Paid Ads,2025-06-21,Platinum
+C0095,Karthik Morgan,karthik.morgan95@shoppulse.example,North,Lucknow,20.0,Female,Organic Search,2025-02-09,Gold
+C0096,Nikhil Bennett,nikhil.bennett96@shoppulse.example,East,Patna,49.0,Female,Referral,2026-08-29,Bronze
+C0097,Manish Lopez,manish.lopez97@shoppulse.example,West,Mumbai,29.0,Non-binary,Referral,2026-08-08,Gold
+C0098,Leo Gupta,leo.gupta98@shoppulse.example,South,Bengaluru,22.0,Female,Social Media,2025-10-02,Silver
+C0099,Ritu Patel,ritu.patel99@shoppulse.example,North,Delhi,39.0,Male,Paid Ads,2026-04-21,Silver
+C0100,Lucas Joshi,lucas.joshi100@shoppulse.example,North,Delhi,32.0,Male,Referral,2025-01-16,Silver
+C0101,Mia Singh,mia.singh101@shoppulse.example,North,Jaipur,36.0,Male,Paid Ads,2026-08-14,Silver
+C0102,Siddharth Kumar,siddharth.kumar102@shoppulse.example,South,Chennai,33.0,Female,Email Campaign,2026-06-16,Gold
+C0103,Ritu Malhotra,ritu.malhotra103@shoppulse.example,Central,Raipur,18.0,Female,Organic Search,2025-08-09,Silver
+C0104,Chloe Kapoor,chloe.kapoor104@shoppulse.example,North,Lucknow,24.0,Male,Organic Search,2025-12-06,Silver
+C0105,Leo Lopez,leo.lopez105@shoppulse.example,West,Ahmedabad,24.0,Male,Social Media,2025-10-15,Gold
+C0106,Amelia Menon,amelia.menon106@shoppulse.example,West,Pune,41.0,Female,Referral,2025-05-13,Bronze
+C0107,Pranav Reddy,pranav.reddy107@shoppulse.example,East,Bhubaneswar,33.0,Female,Organic Search,2025-06-27,Gold
+C0108,Arjun Hayes,arjun.hayes108@shoppulse.example,East,Guwahati,37.0,Male,Social Media,2026-08-28,Gold
+C0109,Tanvi Iyer,tanvi.iyer109@shoppulse.example,South,Bengaluru,29.0,Male,Organic Search,2026-11-04,Bronze
+C0110,Sophia Hayes,sophia.hayes110@shoppulse.example,North,Lucknow,38.0,Male,Organic Search,2025-12-18,Silver
+C0111,Omar Menon,omar.menon111@shoppulse.example,East,Guwahati,31.0,Male,Organic Search,2025-01-27,Gold
+C0112,Sophia Carter,sophia.carter112@shoppulse.example,Central,Bhopal,30.0,Male,Referral,2025-02-18,Silver
+C0113,Divya Mehta,divya.mehta113@shoppulse.example,North,Delhi,34.0,Male,Paid Ads,2025-11-02,Silver
+C0114,Arjun Rivera,arjun.rivera114@shoppulse.example,South,Kochi,33.0,Male,Referral,2026-09-10,Silver
+C0115,Amelia Foster,amelia.foster115@shoppulse.example,Central,Nagpur,56.0,Male,Organic Search,2026-02-04,Silver
+C0116,Shruti Verma,shruti.verma116@shoppulse.example,Central,Nagpur,24.0,Female,Referral,2026-11-25,Bronze
+C0117,Divya Collins,divya.collins117@shoppulse.example,North,Chandigarh,19.0,Male,Referral,2025-05-12,Silver
+C0118,Pooja Mehta,pooja.mehta118@shoppulse.example,West,Pune,35.0,Female,Organic Search,2025-05-26,Silver
+C0119,Aditya Bennett,aditya.bennett119@shoppulse.example,West,Mumbai,26.0,Male,Organic Search,2026-12-09,Bronze
+C0120,Divya Patel,divya.patel120@shoppulse.example,North,Jaipur,18.0,Female,Social Media,2025-05-18,Gold
+C0121,Ananya Mehta,ananya.mehta121@shoppulse.example,West,Mumbai,22.0,Male,Social Media,2025-11-19,Silver
+C0122,Pranav Desai,pranav.desai122@shoppulse.example,Central,Indore,54.0,Female,Social Media,2025-03-29,Bronze
+C0123,Marcus Patel,marcus.patel123@shoppulse.example,North,Lucknow,24.0,Male,Social Media,2026-02-09,Silver
+C0124,Pranav Kumar,pranav.kumar124@shoppulse.example,Central,Nagpur,18.0,Male,Referral,2025-08-26,Platinum
+C0125,Sophia Carter,sophia.carter125@shoppulse.example,South,Chennai,53.0,Male,Paid Ads,2026-01-11,Silver
+C0126,Marcus Bhat,marcus.bhat126@shoppulse.example,South,Hyderabad,22.0,Male,Paid Ads,2026-06-11,Bronze
+C0127,Manish Reed,manish.reed127@shoppulse.example,South,Chennai,60.0,Female,Paid Ads,2025-05-04,Gold
+C0128,Sneha Gupta,sneha.gupta128@shoppulse.example,South,Chennai,29.0,Male,Social Media,2026-10-07,Silver
+C0129,Hannah Iyer,hannah.iyer129@shoppulse.example,South,Kochi,49.0,Female,Social Media,2026-08-13,Silver
+C0130,Karthik Bhat,karthik.bhat130@shoppulse.example,North,Lucknow,30.0,Female,Organic Search,2026-04-21,Platinum
+C0131,Ishita Desai,ishita.desai131@shoppulse.example,West,Mumbai,37.0,Female,Referral,2025-02-20,Silver
+C0132,Ishita Bansal,ishita.bansal132@shoppulse.example,Central,Nagpur,31.0,Female,Organic Search,2026-05-09,Bronze
+C0133,Leo Patel,leo.patel133@shoppulse.example,North,Chandigarh,30.0,Female,Paid Ads,2026-09-03,Silver
+C0134,Manish Gupta,manish.gupta134@shoppulse.example,Central,Bhopal,35.0,Female,Organic Search,2026-10-15,Silver
+C0135,Hannah Reed,hannah.reed135@shoppulse.example,South,Kochi,37.0,Female,Paid Ads,2026-10-16,Gold
+C0136,Divya Kapoor,divya.kapoor136@shoppulse.example,West,Surat,34.0,Non-binary,Paid Ads,2025-08-06,Gold
+C0137,Ananya Sharma,ananya.sharma137@shoppulse.example,North,Chandigarh,33.0,Female,Social Media,2026-04-15,Silver
+C0138,Olivia Reed,olivia.reed138@shoppulse.example,North,Lucknow,26.0,Female,Paid Ads,2025-03-24,Gold
+C0139,Leo Reddy,leo.reddy139@shoppulse.example,South,Kochi,32.0,Male,Email Campaign,2026-10-23,Bronze
+C0140,Zain Foster,zain.foster140@shoppulse.example,SOUTH,Kochi,47.0,Male,Organic Search,2026-06-02,Gold
+C0141,Shruti Gupta,shruti.gupta141@shoppulse.example,South,Bengaluru,25.0,Female,Organic Search,2026-02-06,Silver
+C0142,Ritu Bennett,ritu.bennett142@shoppulse.example,North,Chandigarh,35.0,Female,Organic Search,2026-03-08,Silver
+C0143,Varun Brooks,varun.brooks143@shoppulse.example,West,Pune,44.0,Male,Organic Search,2026-09-13,Gold
+C0144,Marcus Kumar,marcus.kumar144@shoppulse.example,North,Lucknow,37.0,Male,Paid Ads,2026-10-17,Silver
+C0145,Lucas Carter,lucas.carter145@shoppulse.example,West,Ahmedabad,41.0,Male,Organic Search,2026-09-15,Platinum
+C0146,Mia Nair,mia.nair146@shoppulse.example,South,Bengaluru,22.0,Male,Paid Ads,2025-03-05,Silver
+C0147,Vikram Gupta,vikram.gupta147@shoppulse.example,East,Patna,35.0,Female,Paid Ads,2025-05-14,Silver
+C0148,Lucas Malhotra,lucas.malhotra148@shoppulse.example,South,Kochi,30.0,Non-binary,Paid Ads,2026-11-19,Bronze
+C0149,Sneha Joshi,sneha.joshi149@shoppulse.example,North,Lucknow,30.0,Female,Email Campaign,2026-08-21,Silver
+C0150,Suresh Rivera,suresh.rivera150@shoppulse.example,South,Chennai,46.0,Female,Referral,2025-11-30,Platinum
+C0151,Karthik Rivera,karthik.rivera151@shoppulse.example,South,Hyderabad,30.0,Female,Paid Ads,2026-01-05,Silver
+C0152,Marcus Kim,marcus.kim152@shoppulse.example,North,Delhi,35.0,Male,Paid Ads,2025-09-04,Silver
+C0153,Leo Gupta,leo.gupta153@shoppulse.example,East,Patna,18.0,Male,Paid Ads,2026-08-17,Platinum
+C0154,Tanvi Lopez,tanvi.lopez154@shoppulse.example,North,Chandigarh,49.0,Male,Organic Search,2026-02-06,Gold
+C0155,Leo Reddy,leo.reddy155@shoppulse.example,West,Pune,41.0,Male,Referral,2026-03-12,Gold
+C0156,Siddharth Morgan,siddharth.morgan156@shoppulse.example,North,Jaipur,32.0,Female,Referral,2026-04-09,Gold
+C0157,Leo Morgan,leo.morgan157@shoppulse.example,North,Chandigarh,29.0,Female,Paid Ads,2025-08-03,Bronze
+C0158,Lucas Morgan,lucas.morgan158@shoppulse.example,South,Chennai,38.0,Male,Social Media,2025-02-01,Silver
+C0159,Daniel Mehta,daniel.mehta159@shoppulse.example,West,Mumbai,44.0,Male,Referral,2025-12-23,Bronze
+C0160,Emma Iyer,emma.iyer160@shoppulse.example,South,Hyderabad,49.0,Female,Organic Search,2025-11-15,Bronze
+C0161,Aditya Morgan,aditya.morgan161@shoppulse.example,Central,Indore,40.0,Female,Paid Ads,2025-08-26,Silver
+C0162,Sneha Hayes,sneha.hayes162@shoppulse.example,North,Jaipur,33.0,Male,Email Campaign,2025-11-17,Bronze
+C0163,Arjun Reddy,arjun.reddy163@shoppulse.example,South,Kochi,42.0,Female,Referral,2026-05-06,Platinum
+C0164,Aarav Gupta,aarav.gupta164@shoppulse.example,North,Chandigarh,40.0,Male,Social Media,2026-07-05,Silver
+C0165,Divya Kapoor,divya.kapoor165@shoppulse.example,North,Delhi,33.0,Female,Organic Search,2025-04-03,Silver
+C0166,Olivia Patel,olivia.patel166@shoppulse.example,  east ,Bhubaneswar,40.0,Female,Social Media,2025-09-22,Gold
+C0167,Lucas Foster,lucas.foster167@shoppulse.example,North,Delhi,39.0,Male,Paid Ads,2025-07-06,Silver
+C0168,Noah Patel,noah.patel168@shoppulse.example,South,Kochi,32.0,Male,Organic Search,2025-02-10,Silver
+C0169,Varun Kumar,varun.kumar169@shoppulse.example,South,Bengaluru,28.0,Female,Social Media,2025-01-25,Silver
+C0170,Ethan Bennett,ethan.bennett170@shoppulse.example,West,Pune,39.0,Male,Social Media,2025-10-06,Silver
+C0171,Arjun Kumar,arjun.kumar171@shoppulse.example,West,Surat,23.0,Female,Organic Search,2025-05-19,Gold
+C0172,Ritu Kim,ritu.kim172@shoppulse.example,Central,Raipur,21.0,Female,Organic Search,2026-05-30,Silver
+C0173,Ananya Bennett,ananya.bennett173@shoppulse.example,South,Chennai,35.0,Female,Paid Ads,2026-09-17,Silver
+C0174,Neha Lopez,neha.lopez174@shoppulse.example,West,Ahmedabad,38.0,Female,Email Campaign,2025-10-26,Silver
+C0175,Daniel Joshi,daniel.joshi175@shoppulse.example,East,Guwahati,35.0,Female,Organic Search,2026-01-03,Gold
+C0176,Zain Reed,zain.reed176@shoppulse.example,North,Lucknow,36.0,Non-binary,Paid Ads,2025-06-10,Platinum
+C0177,Ishita Nair,ishita.nair177@shoppulse.example,North,Lucknow,,Male,Paid Ads,2025-12-15,Bronze
+C0178,Meera Morgan,meera.morgan178@shoppulse.example,North,Delhi,38.0,Male,Organic Search,2025-02-13,Silver
+C0179,Rohan Singh,rohan.singh179@shoppulse.example,West,Ahmedabad,47.0,Male,Paid Ads,2026-09-02,Silver
+C0180,Aditi Carter,aditi.carter180@shoppulse.example,East,Bhubaneswar,41.0,Male,Email Campaign,2025-08-22,Platinum
+C0181,Sophia Iyer,sophia.iyer181@shoppulse.example,South,Chennai,40.0,Male,Referral,2025-06-02,Gold
+C0182,Olivia Malhotra,olivia.malhotra182@shoppulse.example,North,Delhi,35.0,Male,Paid Ads,2026-04-05,Bronze
+C0183,Manish Brooks,manish.brooks183@shoppulse.example,West,Ahmedabad,35.0,Male,Email Campaign,2025-06-11,Bronze
+C0184,Noah Desai,noah.desai184@shoppulse.example,North,Chandigarh,31.0,Female,Social Media,2026-03-14,Gold
+C0185,Lucas Hayes,lucas.hayes185@shoppulse.example,South,Hyderabad,36.0,Non-binary,Referral,2026-08-05,Platinum
+C0186,Aria Wright,aria.wright186@shoppulse.example,East,Patna,22.0,Female,Social Media,2025-02-10,Platinum
+C0187,Omar Brooks,omar.brooks187@shoppulse.example,North,Chandigarh,47.0,Male,Social Media,2026-03-01,Platinum
+C0188,Emma Singh,emma.singh188@shoppulse.example,South,Hyderabad,25.0,Male,Paid Ads,2025-11-03,Silver
+C0189,Sneha Menon,sneha.menon189@shoppulse.example,North,Jaipur,41.0,Male,Organic Search,2025-05-29,Gold
+C0190,Siddharth Singh,siddharth.singh190@shoppulse.example,North,Jaipur,45.0,Female,Social Media,2026-03-06,Silver
+C0191,Marcus Menon,marcus.menon191@shoppulse.example,West,Surat,40.0,Female,Referral,2025-07-12,Platinum
+C0192,Ritu Wright,ritu.wright192@shoppulse.example,South,Kochi,55.0,Female,Paid Ads,2026-09-01,Platinum
+C0193,Liam Collins,liam.collins193@shoppulse.example,NORTH,Chandigarh,18.0,Non-binary,Paid Ads,2025-09-06,Silver
+C0194,Arjun Hayes,arjun.hayes194@shoppulse.example,East,Kolkata,28.0,Female,Paid Ads,2025-10-10,Silver
+C0195,Karthik Nair,karthik.nair195@shoppulse.example,South,Kochi,45.0,Male,Social Media,2026-11-14,Silver
+C0196,Aria Carter,aria.carter196@shoppulse.example,North,Chandigarh,21.0,Male,Paid Ads,2025-04-28,Silver
+C0197,Sneha Kim,sneha.kim197@shoppulse.example,South,Hyderabad,25.0,Male,Organic Search,2026-01-08,Silver
+C0198,Marcus Wright,marcus.wright198@shoppulse.example,South,Bengaluru,37.0,Male,Social Media,2026-04-27,Silver
+C0199,Shruti Reddy,shruti.reddy199@shoppulse.example,South,Hyderabad,19.0,Female,Paid Ads,2025-05-29,Gold
+C0200,Sophia Das,sophia.das200@shoppulse.example,West,Mumbai,33.0,Male,Organic Search,2024-12-30,Platinum
+C0201,Shruti Singh,shruti.singh201@shoppulse.example,North,Lucknow,37.0,Male,Paid Ads,2026-05-09,Platinum
+C0202,Emma Collins,emma.collins202@shoppulse.example,North,Chandigarh,34.0,Non-binary,Paid Ads,2026-09-10,Silver
+C0203,Leo Bansal,leo.bansal203@shoppulse.example,East,Patna,35.0,Female,Referral,2026-09-21,Gold
+C0204,Divya Foster,divya.foster204@shoppulse.example,East,Kolkata,26.0,Male,Referral,2026-11-02,Gold
+C0205,Aria Nair,aria.nair205@shoppulse.example,East,Bhubaneswar,34.0,Male,Paid Ads,2026-08-15,Silver
+C0206,Pooja Reddy,pooja.reddy206@shoppulse.example,East,Kolkata,29.0,Female,Organic Search,2026-07-08,Silver
+C0207,Kavya Foster,kavya.foster207@shoppulse.example,South,Kochi,30.0,Male,Social Media,2025-08-23,Silver
+C0208,Sophia Carter,sophia.carter208@shoppulse.example,Central,Raipur,40.0,Male,Paid Ads,2026-11-19,Gold
+C0209,Tanvi Brooks,tanvi.brooks209@shoppulse.example,West,Ahmedabad,20.0,Male,Referral,2025-09-27,Gold
+C0210,Aditya Bansal,aditya.bansal210@shoppulse.example,West,Pune,18.0,Male,Referral,2026-06-10,Silver
+C0211,Aria Das,aria.das211@shoppulse.example,South,Kochi,40.0,Female,Email Campaign,2026-10-14,Silver
+C0212,Suresh Gupta,suresh.gupta212@shoppulse.example,South,Kochi,34.0,Male,Referral,2025-02-16,Silver
+C0213,Ishita Das,ishita.das213@shoppulse.example,North,Chandigarh,45.0,Male,Organic Search,2025-07-25,Silver
+C0214,Ananya Verma,ananya.verma214@shoppulse.example,South,Kochi,25.0,Non-binary,Organic Search,2026-10-26,Silver
+C0215,Siddharth Foster,siddharth.foster215@shoppulse.example,West,Surat,32.0,Female,Paid Ads,2026-08-28,Gold
+C0216,Ananya Gupta,ananya.gupta216@shoppulse.example,West,Pune,33.0,Female,Paid Ads,2025-06-23,Silver
+C0217,Neha Reddy,neha.reddy217@shoppulse.example,Central,Raipur,27.0,Male,Social Media,2025-04-10,Gold
+C0218,Aarav Bansal,aarav.bansal218@shoppulse.example,East,Kolkata,24.0,Male,Email Campaign,2025-06-30,Gold
+C0219,Arjun Collins,arjun.collins219@shoppulse.example,South,Bengaluru,40.0,Male,Paid Ads,2026-05-18,Silver
+C0220,Aarav Bennett,aarav.bennett220@shoppulse.example,West,Pune,19.0,Male,Organic Search,2025-01-10,Bronze
+C0221,Sneha Kim,sneha.kim221@shoppulse.example,West,Pune,23.0,Female,Email Campaign,2026-10-16,Silver
+C0222,Pooja Morgan,pooja.morgan222@shoppulse.example,West,Ahmedabad,31.0,Male,Paid Ads,2026-10-24,Silver
+C0223,Chloe Chopra,chloe.chopra223@shoppulse.example,North,Delhi,41.0,Male,Paid Ads,2025-07-17,Gold
+C0224,Zain Bansal,zain.bansal224@shoppulse.example,West,Ahmedabad,27.0,Female,Paid Ads,2026-09-20,Gold
+C0225,Leo Hayes,leo.hayes225@shoppulse.example,South,Kochi,26.0,Male,Social Media,2025-01-10,Bronze
+C0226,Daniel Gupta,daniel.gupta226@shoppulse.example,East,Guwahati,31.0,Male,Organic Search,2025-05-27,Silver
+C0227,Rahul Singh,rahul.singh227@shoppulse.example,North,Lucknow,36.0,Female,Organic Search,2025-10-21,Gold
+C0228,Noah Morgan,noah.morgan228@shoppulse.example,West,Surat,29.0,Male,Organic Search,2025-02-03,Silver
+C0229,Omar Bansal,omar.bansal229@shoppulse.example,West,Surat,43.0,Female,Organic Search,2025-10-17,Platinum
+C0230,Nandini Brooks,nandini.brooks230@shoppulse.example,West,Mumbai,43.0,Female,Email Campaign,2025-08-28,Platinum
+C0231,Neha Mehta,neha.mehta231@shoppulse.example,West,Surat,31.0,Female,Paid Ads,2026-08-11,Bronze
+C0232,Omar Mehta,omar.mehta232@shoppulse.example,WEST,Ahmedabad,51.0,Male,Organic Search,2026-11-22,Bronze
+C0233,Aditya Sharma,aditya.sharma233@shoppulse.example,West,Ahmedabad,33.0,Female,Paid Ads,2026-09-01,Silver
+C0234,Aditya Chopra,aditya.chopra234@shoppulse.example,South,Hyderabad,43.0,Male,Organic Search,2026-11-01,Bronze
+C0235,Gaurav Patel,gaurav.patel235@shoppulse.example,South,Bengaluru,36.0,Female,Organic Search,2026-01-29,Platinum
+C0236,Rohan Kim,rohan.kim236@shoppulse.example,South,Hyderabad,35.0,Non-binary,Social Media,2025-09-07,Silver
+C0237,Aditya Carter,aditya.carter237@shoppulse.example,East,Guwahati,18.0,Female,Organic Search,2026-02-11,Bronze
+C0238,Ritu Das,ritu.das238@shoppulse.example,North,Chandigarh,22.0,Non-binary,Referral,2025-10-10,Silver
+C0239,Marcus Rivera,marcus.rivera239@shoppulse.example,West,Ahmedabad,30.0,Female,Referral,2026-10-28,Silver
+C0240,Ethan Wright,ethan.wright240@shoppulse.example,South,Hyderabad,43.0,Male,Paid Ads,2025-12-28,Silver
+C0241,Gaurav Mehta,gaurav.mehta241@shoppulse.example,South,Chennai,36.0,Female,Organic Search,2025-10-21,Silver
+C0242,Aria Malhotra,aria.malhotra242@shoppulse.example,North,Lucknow,30.0,Male,Referral,2025-07-23,Silver
+C0243,Mia Bhat,mia.bhat243@shoppulse.example,South,Chennai,38.0,Male,Paid Ads,2025-08-26,Bronze
+C0244,Divya Wright,divya.wright244@shoppulse.example,Central,Bhopal,43.0,Female,Paid Ads,2025-05-24,Gold
+C0245,Ethan Brooks,ethan.brooks245@shoppulse.example,South,Chennai,,Male,Paid Ads,2026-01-27,Silver
+C0246,Manish Bhat,manish.bhat246@shoppulse.example,South,Kochi,35.0,Female,Organic Search,2026-03-17,Bronze
+C0247,Sophia Foster,sophia.foster247@shoppulse.example,South,Hyderabad,33.0,Male,Paid Ads,2025-06-28,Silver
+C0248,Omar Bennett,omar.bennett248@shoppulse.example,South,Kochi,32.0,Female,Email Campaign,2025-02-20,Silver
+C0249,Varun Rao,varun.rao249@shoppulse.example,North,Lucknow,25.0,Male,Organic Search,2025-11-26,Bronze
+C0250,Vikram Nair,vikram.nair250@shoppulse.example,West,Surat,24.0,Female,Organic Search,2026-04-18,Silver
+C0251,Noah Collins,noah.collins251@shoppulse.example,South,Kochi,38.0,Female,Referral,2025-12-14,Platinum
+C0252,Priya Das,priya.das252@shoppulse.example,East,Guwahati,43.0,Male,Organic Search,2026-10-03,Bronze
+C0253,Neha Verma,neha.verma253@shoppulse.example,Central,Bhopal,30.0,Female,Organic Search,2026-10-15,Silver
+C0254,Aditi Gupta,aditi.gupta254@shoppulse.example,South,Kochi,30.0,Female,Paid Ads,2026-04-04,Gold
+C0255,Sneha Reddy,sneha.reddy255@shoppulse.example,North,Lucknow,18.0,Male,Paid Ads,2026-04-18,Silver
+C0256,Sneha Lopez,sneha.lopez256@shoppulse.example,West,Ahmedabad,18.0,Male,Referral,2026-11-12,Bronze
+C0257,Aditya Bhat,aditya.bhat257@shoppulse.example,Central,Raipur,45.0,Male,Organic Search,2026-11-04,Bronze
+C0258,Rohan Joshi,rohan.joshi258@shoppulse.example,Central,Nagpur,26.0,Male,Organic Search,2026-08-08,Gold
+C0259,Ritu Rao,ritu.rao259@shoppulse.example,East,Patna,18.0,Male,Referral,2026-08-31,Silver
+C0260,Chloe Gupta,chloe.gupta260@shoppulse.example,South,Chennai,55.0,Male,Organic Search,2025-01-25,Silver
+C0261,Amelia Kim,amelia.kim261@shoppulse.example,Central,Nagpur,27.0,Female,Organic Search,2025-06-04,Gold
+C0262,Sophia Rivera,sophia.rivera262@shoppulse.example,South,Kochi,18.0,Female,Organic Search,2025-08-02,Silver
+C0263,Meera Rivera,meera.rivera263@shoppulse.example,West,Pune,33.0,Female,Social Media,2026-02-26,Gold
+C0264,Ritu Morgan,ritu.morgan264@shoppulse.example,South,Chennai,40.0,Male,Organic Search,2026-11-15,Platinum
+C0265,Noah Foster,noah.foster265@shoppulse.example,North,Delhi,39.0,Male,Paid Ads,2025-11-23,Platinum
+C0266,Aarav Kapoor,aarav.kapoor266@shoppulse.example,South,Bengaluru,41.0,Male,Social Media,2026-07-30,Silver
+C0267,Omar Rivera,omar.rivera267@shoppulse.example,North,Jaipur,23.0,Female,Paid Ads,2025-01-04,Silver
+C0268,Gaurav Bansal,gaurav.bansal268@shoppulse.example,South,Bengaluru,45.0,Male,Paid Ads,2026-11-01,Bronze
+C0269,Rahul Collins,rahul.collins269@shoppulse.example,North,Jaipur,46.0,Male,Organic Search,2026-08-16,Silver
+C0270,Tanvi Morgan,tanvi.morgan270@shoppulse.example,South,Hyderabad,46.0,Female,Paid Ads,2026-02-23,Silver
+C0271,Neha Kim,neha.kim271@shoppulse.example,Central,Nagpur,,Female,Social Media,2025-06-16,Silver
+C0272,Ishita Kim,ishita.kim272@shoppulse.example,South,Hyderabad,29.0,Female,Referral,2025-12-31,Silver
+C0273,Aria Collins,aria.collins273@shoppulse.example,Central,Bhopal,28.0,Male,Paid Ads,2026-07-20,Gold
+C0274,Gaurav Lopez,gaurav.lopez274@shoppulse.example,North,Jaipur,18.0,Male,Organic Search,2026-10-22,Silver
+C0275,Vikram Morgan,vikram.morgan275@shoppulse.example,Central,Raipur,27.0,Male,Referral,2026-05-04,Silver
+C0276,Shruti Gupta,shruti.gupta276@shoppulse.example,North,Chandigarh,18.0,Female,Referral,2025-10-11,Silver
+C0277,Marcus Kim,marcus.kim277@shoppulse.example,Central,Nagpur,18.0,Female,Email Campaign,2026-09-25,Silver
+C0278,Noah Desai,noah.desai278@shoppulse.example,South,Kochi,35.0,Female,Paid Ads,2025-04-15,Silver
+C0279,Priya Wright,priya.wright279@shoppulse.example,North,Lucknow,30.0,Female,Email Campaign,2025-08-28,Platinum
+C0280,Tanvi Collins,tanvi.collins280@shoppulse.example,West,Surat,34.0,Female,Paid Ads,2025-06-10,Platinum
+C0281,Ritu Reddy,ritu.reddy281@shoppulse.example,West,Mumbai,39.0,Male,Organic Search,2026-03-13,Silver
+C0282,Leo Chopra,leo.chopra282@shoppulse.example,East,Bhubaneswar,36.0,Male,Paid Ads,2026-04-01,Silver
+C0283,Elena Joshi,elena.joshi283@shoppulse.example,North,Lucknow,35.0,Male,Paid Ads,2025-12-22,Silver
+C0284,Deepak Sharma,deepak.sharma284@shoppulse.example,West,Pune,32.0,Female,Organic Search,2025-04-09,Silver
+C0285,Ethan Joshi,ethan.joshi285@shoppulse.example,South,Hyderabad,,Male,Paid Ads,2025-02-28,Gold
+C0286,Manish Rivera,manish.rivera286@shoppulse.example,East,Kolkata,21.0,Male,Paid Ads,2025-04-11,Bronze
+C0287,Zain Bansal,zain.bansal287@shoppulse.example,Central,,28.0,Female,Referral,2025-12-11,Gold
+C0288,Shruti Singh,shruti.singh288@shoppulse.example,East,Patna,32.0,Female,Referral,2026-09-11,Silver
+C0289,Ethan Joshi,ethan.joshi289@shoppulse.example,East,Patna,33.0,Female,Paid Ads,2025-02-23,Gold
+C0290,Varun Sharma,varun.sharma290@shoppulse.example,South,Hyderabad,41.0,Female,Social Media,2026-11-15,Bronze
+C0291,Olivia Foster,olivia.foster291@shoppulse.example,West,Surat,31.0,Female,Paid Ads,2026-07-12,Platinum
+C0292,Ishita Desai,ishita.desai292@shoppulse.example,East,Bhubaneswar,38.0,Male,Social Media,2025-02-16,Silver
+C0293,Lucas Iyer,lucas.iyer293@shoppulse.example,South,Chennai,19.0,Male,Referral,2026-04-23,Silver
+C0294,Nandini Verma,nandini.verma294@shoppulse.example,West,Pune,35.0,Male,Paid Ads,2026-11-19,Bronze
+C0295,Sneha Morgan,sneha.morgan295@shoppulse.example,West,Mumbai,34.0,Male,Social Media,2025-07-22,Gold
+C0296,Zain Reed,zain.reed296@shoppulse.example,North,Chandigarh,45.0,Female,Social Media,2025-01-09,Bronze
+C0297,Ishita Rao,ishita.rao297@shoppulse.example,South,Chennai,30.0,Female,Paid Ads,2025-12-26,Gold
+C0298,Gaurav Nair,gaurav.nair298@shoppulse.example,Central,Bhopal,18.0,Male,Referral,2025-03-05,Platinum
+C0299,Omar Kim,omar.kim299@shoppulse.example,South,Chennai,30.0,Female,Referral,2025-01-22,Silver
+C0300,Leo Das,leo.das300@shoppulse.example,West,Ahmedabad,39.0,Male,Paid Ads,2025-03-30,Silver
+C0301,Aria Gupta,aria.gupta301@shoppulse.example,West,Surat,21.0,Female,Referral,2025-07-01,Silver
+C0302,Nandini Bhat,nandini.bhat302@shoppulse.example,South,Chennai,35.0,Male,Social Media,2025-11-03,Gold
+C0303,Olivia Bennett,olivia.bennett303@shoppulse.example,Central,Indore,21.0,Female,Organic Search,2025-01-17,Silver
+C0304,Siddharth Morgan,siddharth.morgan304@shoppulse.example,South,Kochi,50.0,Female,Organic Search,2026-05-06,Silver
+C0305,Ishita Gupta,ishita.gupta305@shoppulse.example,West,Ahmedabad,28.0,Female,Organic Search,2025-06-19,Silver
+C0306,Elena Bansal,elena.bansal306@shoppulse.example,West,Pune,20.0,Female,Paid Ads,2026-08-28,Platinum
+C0307,Vikram Mehta,vikram.mehta307@shoppulse.example,East,Patna,28.0,Male,Organic Search,2025-05-31,Silver
+C0308,Liam Kumar,liam.kumar308@shoppulse.example,North,Delhi,35.0,Male,Social Media,2025-01-07,Platinum
+C0309,Arjun Rivera,arjun.rivera309@shoppulse.example,West,Pune,37.0,Male,Referral,2025-01-12,Silver
+C0310,Amelia Rao,amelia.rao310@shoppulse.example,  south ,Hyderabad,45.0,Male,Referral,2025-05-20,Gold
+C0311,Kavya Gupta,kavya.gupta311@shoppulse.example,Central,Bhopal,26.0,Male,Social Media,2025-11-01,Silver
+C0312,Manish Mehta,manish.mehta312@shoppulse.example,South,Bengaluru,40.0,Female,Organic Search,2025-02-18,Silver
+C0313,Chloe Patel,chloe.patel313@shoppulse.example,  west ,Ahmedabad,18.0,Female,Organic Search,2026-10-28,Silver
+C0314,Ananya Chopra,ananya.chopra314@shoppulse.example,South,Bengaluru,23.0,Male,Organic Search,2026-10-20,Silver
+C0315,Aarav Hayes,aarav.hayes315@shoppulse.example,Central,Bhopal,19.0,Male,Paid Ads,2025-08-10,Bronze
+C0316,Neha Wright,neha.wright316@shoppulse.example,Central,Indore,25.0,Female,Organic Search,2025-06-03,Platinum
+C0317,Ananya Kim,ananya.kim317@shoppulse.example,South,Kochi,39.0,Male,Paid Ads,2025-06-27,Silver
+C0318,Meera Das,meera.das318@shoppulse.example,North,Delhi,27.0,Female,Paid Ads,2026-10-19,Gold
+C0319,Mia Kumar,mia.kumar319@shoppulse.example,South,Kochi,28.0,Female,Social Media,2025-09-16,Bronze
+C0320,Nandini Iyer,nandini.iyer320@shoppulse.example,South,Bengaluru,35.0,Female,Paid Ads,2026-11-19,Silver
+C0321,Zain Mehta,zain.mehta321@shoppulse.example,West,Pune,37.0,Female,Paid Ads,2025-08-09,Silver
+C0322,Arjun Das,arjun.das322@shoppulse.example,West,Mumbai,29.0,Male,Social Media,2026-02-17,Platinum
+C0323,Nikhil Kumar,nikhil.kumar323@shoppulse.example,South,Chennai,23.0,Female,Organic Search,2025-08-13,Bronze
+C0324,Karthik Iyer,karthik.iyer324@shoppulse.example,North,Delhi,48.0,Female,Organic Search,2025-04-09,Bronze
+C0325,Deepak Singh,deepak.singh325@shoppulse.example,North,Delhi,29.0,Female,Referral,2025-04-08,Bronze
+C0326,Pooja Foster,pooja.foster326@shoppulse.example,Central,Nagpur,30.0,Male,Organic Search,2025-10-08,Platinum
+C0327,Ananya Joshi,ananya.joshi327@shoppulse.example,North,Delhi,31.0,Male,Email Campaign,2026-05-15,Platinum
+C0328,Ritu Carter,ritu.carter328@shoppulse.example,North,Lucknow,38.0,Male,Organic Search,2026-07-15,Gold
+C0329,Pooja Collins,pooja.collins329@shoppulse.example,South,Kochi,18.0,Male,Email Campaign,2026-03-30,Silver
+C0330,Pooja Singh,pooja.singh330@shoppulse.example,North,Lucknow,52.0,Male,Organic Search,2025-05-10,Silver
+C0331,Aarav Rivera,aarav.rivera331@shoppulse.example,West,Ahmedabad,29.0,Male,Organic Search,2026-05-01,Silver
+C0332,Ananya Singh,ananya.singh332@shoppulse.example,West,Mumbai,,Male,Organic Search,2026-08-19,Gold
+C0333,Shruti Collins,shruti.collins333@shoppulse.example,Central,Indore,20.0,Female,Referral,2024-12-29,Silver
+C0334,Lucas Nair,lucas.nair334@shoppulse.example,South,Hyderabad,34.0,Male,Organic Search,2025-10-05,Gold
+C0335,Leo Carter,leo.carter335@shoppulse.example,South,Chennai,50.0,Female,Organic Search,2026-12-09,Bronze
+C0336,Siddharth Morgan,siddharth.morgan336@shoppulse.example,South,Kochi,48.0,Female,Organic Search,2026-08-21,Silver
+C0337,Nikhil Iyer,nikhil.iyer337@shoppulse.example,North,Jaipur,38.0,Male,Social Media,2026-10-07,Silver
+C0338,Manish Singh,manish.singh338@shoppulse.example,North,Chandigarh,24.0,Female,Email Campaign,2026-11-10,Silver
+C0339,Neha Patel,neha.patel339@shoppulse.example,Central,Raipur,44.0,Female,Referral,2025-09-07,Silver
+C0340,Arjun Iyer,arjun.iyer340@shoppulse.example,North,Chandigarh,18.0,Male,Organic Search,2026-02-03,Bronze
+C0341,Nikhil Kumar,nikhil.kumar341@shoppulse.example,North,Delhi,24.0,Male,Organic Search,2025-06-18,Silver
+C0342,Tanvi Iyer,tanvi.iyer342@shoppulse.example,North,Lucknow,32.0,Male,Organic Search,2026-11-20,Bronze
+C0343,Deepak Reed,deepak.reed343@shoppulse.example,North,Chandigarh,18.0,Female,Email Campaign,2026-06-12,Gold
+C0344,Amelia Chopra,amelia.chopra344@shoppulse.example,East,Patna,28.0,Female,Paid Ads,2025-03-01,Silver
+C0345,Arjun Foster,arjun.foster345@shoppulse.example,North,Chandigarh,40.0,Male,Referral,2025-06-25,Bronze
+C0346,Varun Wright,varun.wright346@shoppulse.example,East,Patna,26.0,Female,Paid Ads,2025-08-25,Silver
+C0347,Priya Carter,priya.carter347@shoppulse.example,East,Kolkata,40.0,Male,Email Campaign,2026-06-08,Silver
+C0348,Mia Desai,mia.desai348@shoppulse.example,Central,Indore,55.0,Male,Organic Search,2026-08-06,Gold
+C0349,Aditya Rivera,aditya.rivera349@shoppulse.example,South,Hyderabad,36.0,Male,Organic Search,2025-10-28,Silver
+C0350,Priya Brooks,priya.brooks350@shoppulse.example,Central,Bhopal,40.0,Female,Referral,2025-05-27,Gold
+C0351,Olivia Reddy,olivia.reddy351@shoppulse.example,North,Chandigarh,44.0,Female,Referral,2025-12-27,Platinum
+C0352,Amelia Malhotra,amelia.malhotra352@shoppulse.example,West,Ahmedabad,28.0,Female,Social Media,2025-08-11,Bronze
+C0353,Mia Singh,mia.singh353@shoppulse.example,West,Ahmedabad,40.0,Male,Email Campaign,2026-07-17,Silver
+C0354,Tanvi Bansal,tanvi.bansal354@shoppulse.example,South,Hyderabad,28.0,Male,Social Media,2026-09-13,Silver
+C0355,Neha Brooks,neha.brooks355@shoppulse.example,North,Chandigarh,35.0,Female,Paid Ads,2025-01-28,Silver
+C0356,Aarav Kim,aarav.kim356@shoppulse.example,WEST,Mumbai,42.0,Male,Organic Search,2026-01-26,Gold
+C0357,Karthik Lopez,karthik.lopez357@shoppulse.example,North,Delhi,25.0,Male,Organic Search,2026-12-07,Bronze
+C0358,Hannah Bennett,hannah.bennett358@shoppulse.example,South,Chennai,18.0,Male,Organic Search,2026-10-25,Silver
+C0359,Aria Sharma,aria.sharma359@shoppulse.example,North,Lucknow,24.0,Female,Social Media,2026-11-21,Bronze
+C0360,Deepak Verma,deepak.verma360@shoppulse.example,West,Pune,43.0,Female,Organic Search,2025-11-29,Platinum
+C0361,Nikhil Verma,nikhil.verma361@shoppulse.example,North,Chandigarh,23.0,Male,Social Media,2026-10-18,Gold
+C0362,Sneha Bennett,sneha.bennett362@shoppulse.example,East,Patna,42.0,Male,Referral,2026-02-28,Silver
+C0363,Nandini Rao,nandini.rao363@shoppulse.example,North,Jaipur,24.0,Male,Organic Search,2025-07-25,Gold
+C0364,Aria Menon,aria.menon364@shoppulse.example,  west ,Ahmedabad,30.0,Male,Organic Search,2026-04-27,Platinum
+C0365,Meera Nair,meera.nair365@shoppulse.example,South,Kochi,32.0,Female,Organic Search,2026-02-06,Bronze
+C0366,Karthik Patel,karthik.patel366@shoppulse.example,North,Jaipur,23.0,Male,Email Campaign,2026-09-06,Silver
+C0367,Liam Lopez,liam.lopez367@shoppulse.example,Central,Nagpur,30.0,Male,Organic Search,2026-11-22,Silver
+C0368,Shruti Joshi,shruti.joshi368@shoppulse.example,South,Chennai,18.0,Female,Paid Ads,2025-12-17,Gold
+C0369,Chloe Verma,chloe.verma369@shoppulse.example,North,Jaipur,29.0,Male,Social Media,2026-01-27,Silver
+C0370,Deepak Foster,deepak.foster370@shoppulse.example,Central,Raipur,32.0,Female,Referral,2025-04-17,Gold
+C0371,Zain Reddy,zain.reddy371@shoppulse.example,South,Hyderabad,18.0,Non-binary,Organic Search,2026-04-12,Silver
+C0372,Rahul Mehta,rahul.mehta372@shoppulse.example,North,Delhi,24.0,Male,Email Campaign,2025-12-24,Silver
+C0373,Nikhil Carter,nikhil.carter373@shoppulse.example,Central,Indore,35.0,Male,Organic Search,2026-06-17,Silver
+C0374,Emma Collins,emma.collins374@shoppulse.example,Central,Indore,22.0,Female,Social Media,2025-02-14,Silver
+C0375,Meera Singh,meera.singh375@shoppulse.example,East,Kolkata,37.0,Male,Email Campaign,2026-01-06,Silver
+C0376,Varun Foster,varun.foster376@shoppulse.example,South,Kochi,38.0,Female,Referral,2026-08-10,Silver
+C0377,Amelia Kim,amelia.kim377@shoppulse.example,North,Jaipur,35.0,Male,Referral,2026-08-18,Platinum
+C0378,Priya Bennett,priya.bennett378@shoppulse.example,  west ,Ahmedabad,40.0,Non-binary,Paid Ads,2026-11-16,Bronze
+C0379,Aditya Mehta,aditya.mehta379@shoppulse.example,South,Kochi,18.0,Male,Social Media,2026-11-01,Gold
+C0380,Sneha Malhotra,sneha.malhotra380@shoppulse.example,South,Kochi,42.0,Male,Social Media,2025-09-17,Silver
+C0381,Siddharth Kumar,siddharth.kumar381@shoppulse.example,South,Kochi,23.0,Female,Organic Search,2025-10-23,Bronze
+C0382,Rahul Nair,rahul.nair382@shoppulse.example,South,Kochi,33.0,Female,Organic Search,2025-04-11,Silver
+C0383,Maya Kim,maya.kim383@shoppulse.example,East,Kolkata,50.0,Female,Referral,2025-04-08,Gold
+C0384,Liam Brooks,liam.brooks384@shoppulse.example,South,Chennai,29.0,Female,Social Media,2026-08-01,Silver
+C0385,Siddharth Bhat,siddharth.bhat385@shoppulse.example,West,Pune,33.0,Female,Referral,2025-04-07,Gold
+C0386,Omar Sharma,omar.sharma386@shoppulse.example,South,Hyderabad,23.0,Female,Referral,2025-02-22,Silver
+C0387,Ritu Das,ritu.das387@shoppulse.example,South,Kochi,49.0,Female,Social Media,2025-09-29,Silver
+C0388,Emma Kim,emma.kim388@shoppulse.example,East,Kolkata,24.0,Male,Paid Ads,2026-03-16,Silver
+C0389,Daniel Kapoor,daniel.kapoor389@shoppulse.example,South,Bengaluru,39.0,Male,Paid Ads,2026-04-15,Gold
+C0390,Nikhil Bansal,nikhil.bansal390@shoppulse.example,North,Chandigarh,44.0,Male,Email Campaign,2025-10-01,Bronze
+C0391,Omar Mehta,omar.mehta391@shoppulse.example,West,Surat,40.0,Female,Email Campaign,2026-02-08,Gold
+C0392,Rohan Malhotra,rohan.malhotra392@shoppulse.example,South,Hyderabad,,Male,Referral,2026-09-29,Silver
+C0393,Siddharth Joshi,siddharth.joshi393@shoppulse.example,South,Kochi,33.0,Male,Organic Search,2026-03-27,Gold
+C0394,Tanvi Gupta,tanvi.gupta394@shoppulse.example,North,Chandigarh,20.0,Female,Social Media,2026-07-30,Gold
+C0395,Suresh Collins,suresh.collins395@shoppulse.example,West,Surat,49.0,Female,Organic Search,2025-07-18,Silver
+C0396,Rahul Iyer,rahul.iyer396@shoppulse.example,West,Surat,35.0,Non-binary,Paid Ads,2026-04-16,Silver
+C0397,Tanvi Foster,tanvi.foster397@shoppulse.example,Central,Raipur,33.0,Female,Organic Search,2025-10-06,Bronze
+C0398,Elena Joshi,elena.joshi398@shoppulse.example,South,Bengaluru,22.0,Male,Organic Search,2026-08-15,Gold
+C0399,Olivia Gupta,olivia.gupta399@shoppulse.example,North,Lucknow,33.0,Female,Referral,2026-07-25,Silver
+C0400,Ethan Malhotra,ethan.malhotra400@shoppulse.example,West,Mumbai,32.0,Female,Email Campaign,2025-01-02,Silver
+C0401,Aarav Chopra,aarav.chopra401@shoppulse.example,North,Jaipur,50.0,Female,Paid Ads,2026-11-11,Platinum
+C0402,Vikram Reddy,vikram.reddy402@shoppulse.example,South,Chennai,33.0,Female,Paid Ads,2025-10-12,Silver
+C0403,Omar Mehta,omar.mehta403@shoppulse.example,South,Kochi,33.0,Female,Paid Ads,2025-03-09,Gold
+C0404,Aria Mehta,aria.mehta404@shoppulse.example,North,Delhi,22.0,Female,Referral,2025-11-15,Gold
+C0405,Elena Menon,elena.menon405@shoppulse.example,West,Mumbai,25.0,Female,Referral,2026-05-17,Platinum
+C0406,Divya Foster,divya.foster406@shoppulse.example,South,Bengaluru,37.0,Male,Referral,2025-10-05,Silver
+C0407,Elena Sharma,elena.sharma407@shoppulse.example,South,Bengaluru,18.0,Female,Referral,2025-08-18,Gold
+C0408,Karthik Iyer,karthik.iyer408@shoppulse.example,South,Bengaluru,42.0,Non-binary,Paid Ads,2026-11-10,Silver
+C0409,Varun Foster,varun.foster409@shoppulse.example,South,Bengaluru,42.0,Female,Referral,2026-06-15,Bronze
+C0410,Aarav Sharma,aarav.sharma410@shoppulse.example,West,Mumbai,24.0,Male,Social Media,2026-05-30,Silver
+C0411,Vikram Verma,vikram.verma411@shoppulse.example,Central,Bhopal,36.0,Female,Paid Ads,2026-12-01,Bronze
+C0412,Neha Reddy,neha.reddy412@shoppulse.example,West,Ahmedabad,45.0,Female,Social Media,2025-08-09,Gold
+C0413,Rohan Sharma,rohan.sharma413@shoppulse.example,West,Pune,31.0,Male,Paid Ads,2025-10-24,Bronze
+C0414,Sneha Hayes,sneha.hayes414@shoppulse.example,West,Pune,29.0,Male,Organic Search,2025-01-08,Silver
+C0415,Chloe Wright,chloe.wright415@shoppulse.example,West,Pune,31.0,Female,Organic Search,2025-11-30,Silver
+C0416,Mia Wright,mia.wright416@shoppulse.example,West,Surat,35.0,Female,Organic Search,2025-05-18,Silver
+C0417,Omar Mehta,omar.mehta417@shoppulse.example,South,Kochi,27.0,Female,Organic Search,2026-02-12,Silver
+C0418,Manish Sharma,manish.sharma418@shoppulse.example,West,Pune,29.0,Male,Email Campaign,2025-03-14,Silver
+C0419,Chloe Verma,chloe.verma419@shoppulse.example,South,Hyderabad,35.0,Female,Paid Ads,2025-08-05,Silver
+C0420,Sophia Nair,sophia.nair420@shoppulse.example,North,Chandigarh,28.0,Female,Paid Ads,2025-01-23,Silver
+C0421,Olivia Carter,olivia.carter421@shoppulse.example,South,Chennai,21.0,Female,Organic Search,2026-07-07,Gold
+C0422,Pooja Gupta,pooja.gupta422@shoppulse.example,South,Kochi,18.0,Non-binary,Organic Search,2025-12-31,Silver
+C0423,Leo Patel,leo.patel423@shoppulse.example,North,Lucknow,33.0,Male,Organic Search,2025-03-22,Silver
+C0424,Elena Bansal,elena.bansal424@shoppulse.example,Central,Bhopal,44.0,Male,Referral,2025-11-28,Silver
+C0425,Aditya Collins,aditya.collins425@shoppulse.example,South,Kochi,36.0,Female,Social Media,2025-07-02,Silver
+C0426,Hannah Desai,hannah.desai426@shoppulse.example,North,Jaipur,22.0,Female,Social Media,2026-11-29,Bronze
+C0427,Karthik Reddy,karthik.reddy427@shoppulse.example,Central,Raipur,25.0,Female,Organic Search,2025-03-04,Silver
+C0428,Amelia Malhotra,amelia.malhotra428@shoppulse.example,North,Lucknow,29.0,Female,Organic Search,2025-05-17,Bronze
+C0429,Gaurav Reddy,gaurav.reddy429@shoppulse.example,Central,Indore,50.0,Male,Social Media,2026-07-03,Silver
+C0430,Arjun Lopez,arjun.lopez430@shoppulse.example,North,Delhi,51.0,Male,Referral,2026-11-06,Silver
+C0431,Neha Joshi,neha.joshi431@shoppulse.example,West,Pune,49.0,Male,Organic Search,2026-03-05,Silver
+C0432,Deepak Foster,deepak.foster432@shoppulse.example,Central,Bhopal,34.0,Female,Organic Search,2026-11-29,Bronze
+C0433,Daniel Bansal,daniel.bansal433@shoppulse.example,West,Ahmedabad,63.0,Female,Social Media,2026-11-07,Bronze
+C0434,Zain Kapoor,zain.kapoor434@shoppulse.example,West,Pune,26.0,Male,Email Campaign,2025-10-15,Silver
+C0435,Elena Carter,elena.carter435@shoppulse.example,West,Ahmedabad,29.0,Male,Referral,2025-09-30,Silver
+C0436,Ethan Kapoor,ethan.kapoor436@shoppulse.example,West,Surat,41.0,Female,Social Media,2026-01-01,Silver
+C0437,Hannah Nair,hannah.nair437@shoppulse.example,North,Chandigarh,35.0,Male,Email Campaign,2026-03-05,Silver
+C0438,Suresh Bhat,suresh.bhat438@shoppulse.example,West,Mumbai,36.0,Male,Paid Ads,2026-08-23,Silver
+C0439,Leo Rivera,leo.rivera439@shoppulse.example,North,Jaipur,18.0,Female,Referral,2025-08-04,Platinum
+C0440,Omar Carter,omar.carter440@shoppulse.example,Central,Indore,23.0,Male,Organic Search,2025-01-28,Gold
+C0441,Elena Hayes,elena.hayes441@shoppulse.example,West,Pune,32.0,Non-binary,Social Media,2026-11-29,Bronze
+C0442,Vikram Joshi,vikram.joshi442@shoppulse.example,Central,Indore,26.0,Female,Paid Ads,2025-03-20,Silver
+C0443,Mia Menon,mia.menon443@shoppulse.example,North,Lucknow,20.0,Male,Referral,2026-07-05,Gold
+C0444,Elena Bansal,elena.bansal444@shoppulse.example,South,Chennai,27.0,Male,Organic Search,2025-11-25,Silver
+C0445,Emma Kumar,emma.kumar445@shoppulse.example,West,Pune,35.0,Female,Paid Ads,2026-05-26,Silver
+C0446,Kavya Bennett,kavya.bennett446@shoppulse.example,South,Chennai,39.0,Non-binary,Organic Search,2025-12-23,Silver
+C0447,Marcus Sharma,marcus.sharma447@shoppulse.example,North,Jaipur,18.0,Female,Paid Ads,2025-08-26,Bronze
+C0448,Rohan Carter,rohan.carter448@shoppulse.example,South,Bengaluru,32.0,Male,Paid Ads,2026-09-07,Silver
+C0449,Shruti Morgan,shruti.morgan449@shoppulse.example,South,Chennai,32.0,Male,Email Campaign,2026-05-02,Gold
+C0450,Siddharth Sharma,siddharth.sharma450@shoppulse.example,East,Bhubaneswar,35.0,Male,Referral,2025-03-23,Silver
+C0451,Kavya Reed,kavya.reed451@shoppulse.example,East,Kolkata,22.0,Female,Social Media,2025-01-07,Gold
+C0452,Vikram Nair,vikram.nair452@shoppulse.example,North,Jaipur,22.0,Female,Referral,2025-01-29,Silver
+C0453,Pranav Kim,pranav.kim453@shoppulse.example,South,Bengaluru,44.0,Female,Paid Ads,2026-08-19,Platinum
+C0454,Leo Reddy,leo.reddy454@shoppulse.example,West,Mumbai,18.0,Male,Paid Ads,2025-11-03,Silver
+C0455,Suresh Morgan,suresh.morgan455@shoppulse.example,South,Bengaluru,25.0,Male,Paid Ads,2025-04-14,Silver
+C0456,Ethan Kapoor,ethan.kapoor456@shoppulse.example,Central,Bhopal,29.0,Male,Paid Ads,2025-11-11,Bronze
+C0457,Aarav Singh,aarav.singh457@shoppulse.example,North,Delhi,30.0,Female,Referral,2026-05-30,Silver
+C0458,Leo Brooks,leo.brooks458@shoppulse.example,North,Chandigarh,26.0,Female,Organic Search,2025-04-09,Gold
+C0459,Hannah Nair,hannah.nair459@shoppulse.example,West,Surat,37.0,Female,Referral,2025-06-30,Platinum
+C0460,Rahul Lopez,rahul.lopez460@shoppulse.example,Central,Nagpur,36.0,Male,Organic Search,2026-03-09,Silver
+C0461,Rahul Carter,rahul.carter461@shoppulse.example,South,Chennai,31.0,Male,Referral,2025-06-12,Gold
+C0462,Shruti Carter,shruti.carter462@shoppulse.example,Central,Bhopal,27.0,Female,Organic Search,2026-07-02,Gold
+C0463,Shruti Mehta,shruti.mehta463@shoppulse.example,West,Ahmedabad,30.0,Female,Social Media,2026-08-31,Silver
+C0464,Karthik Joshi,karthik.joshi464@shoppulse.example,East,Kolkata,33.0,Female,Social Media,2026-09-14,Bronze
+C0465,Aria Kumar,aria.kumar465@shoppulse.example,West,Mumbai,25.0,Female,Social Media,2025-04-13,Silver
+C0466,Mia Bhat,mia.bhat466@shoppulse.example,Central,Nagpur,38.0,Female,Referral,2026-11-17,Bronze
+C0467,Aditya Kapoor,aditya.kapoor467@shoppulse.example,North,Delhi,42.0,Male,Paid Ads,2026-06-05,Silver
+C0468,Amelia Rao,amelia.rao468@shoppulse.example,West,Pune,46.0,Male,Paid Ads,2025-04-10,Gold
+C0469,Liam Brooks,liam.brooks469@shoppulse.example,North,Lucknow,45.0,Male,Organic Search,2025-11-19,Gold
+C0470,Emma Hayes,emma.hayes470@shoppulse.example,South,Kochi,29.0,Female,Social Media,2026-06-05,Platinum
+C0471,Emma Das,emma.das471@shoppulse.example,West,Ahmedabad,34.0,Female,Referral,2025-02-07,Silver
+C0472,Marcus Kumar,marcus.kumar472@shoppulse.example,East,Patna,31.0,Male,Email Campaign,2025-05-31,Gold
+C0473,Varun Lopez,varun.lopez473@shoppulse.example,West,Mumbai,31.0,Female,Paid Ads,2025-12-17,Platinum
+C0474,Marcus Das,marcus.das474@shoppulse.example,North,Chandigarh,30.0,Female,Organic Search,2025-11-15,Silver
+C0475,Tanvi Iyer,tanvi.iyer475@shoppulse.example,South,Kochi,33.0,Female,Paid Ads,2026-08-23,Silver
+C0476,Rohan Mehta,rohan.mehta476@shoppulse.example,East,Bhubaneswar,44.0,Female,Organic Search,2025-01-30,Silver
+C0477,Nikhil Joshi,nikhil.joshi477@shoppulse.example,East,Patna,35.0,Male,Referral,2025-01-29,Silver
+C0478,Kavya Morgan,kavya.morgan478@shoppulse.example,East,Patna,22.0,Female,Social Media,2025-11-02,Gold
+C0479,Mia Joshi,mia.joshi479@shoppulse.example,East,Guwahati,41.0,Male,Organic Search,2026-05-31,Silver
+C0480,Aditya Rivera,aditya.rivera480@shoppulse.example,South,Bengaluru,35.0,Male,Organic Search,2026-09-01,Silver
+C0481,Daniel Verma,daniel.verma481@shoppulse.example,North,Delhi,37.0,Female,Social Media,2026-04-13,Silver
+C0482,Arjun Sharma,arjun.sharma482@shoppulse.example,CENTRAL,Raipur,35.0,Female,Paid Ads,2026-01-03,Silver
+C0483,Liam Rivera,liam.rivera483@shoppulse.example,South,Bengaluru,36.0,Female,Paid Ads,2025-11-18,Gold
+C0484,Ethan Foster,ethan.foster484@shoppulse.example,  south ,Bengaluru,36.0,Female,Referral,2025-01-04,Bronze
+C0485,Aarav Rivera,aarav.rivera485@shoppulse.example,West,Ahmedabad,18.0,Female,Paid Ads,2025-06-25,Platinum
+C0486,Ethan Reed,ethan.reed486@shoppulse.example,East,Guwahati,37.0,Male,Email Campaign,2026-08-08,Silver
+C0487,Sophia Wright,sophia.wright487@shoppulse.example,North,Lucknow,26.0,Male,Organic Search,2026-03-30,Gold
+C0488,Hannah Iyer,hannah.iyer488@shoppulse.example,West,Surat,28.0,Female,Social Media,2026-12-11,Bronze
+C0489,Tanvi Nair,tanvi.nair489@shoppulse.example,North,Delhi,32.0,Female,Social Media,2025-09-16,Bronze
+C0490,Vikram Menon,vikram.menon490@shoppulse.example,North,Delhi,48.0,Male,Referral,2025-05-20,Silver
+C0491,Suresh Nair,suresh.nair491@shoppulse.example,Central,Bhopal,23.0,Female,Referral,2025-02-18,Silver
+C0492,Rohan Desai,rohan.desai492@shoppulse.example,East,Kolkata,32.0,Non-binary,Paid Ads,2025-09-04,Silver
+C0493,Aditi Brooks,aditi.brooks493@shoppulse.example,West,Surat,30.0,Male,Referral,2025-01-01,Silver
+C0494,Sophia Kapoor,sophia.kapoor494@shoppulse.example,West,Ahmedabad,41.0,Male,Paid Ads,2026-10-10,Bronze
+C0495,Maya Kim,maya.kim495@shoppulse.example,East,Guwahati,30.0,Male,Organic Search,2026-08-25,Silver
+C0496,Tanvi Iyer,tanvi.iyer496@shoppulse.example,West,Ahmedabad,35.0,Male,Social Media,2025-09-09,Bronze
+C0497,Deepak Wright,deepak.wright497@shoppulse.example,West,Ahmedabad,23.0,Male,Email Campaign,2025-02-20,Silver
+C0498,Liam Iyer,liam.iyer498@shoppulse.example,South,Kochi,43.0,Male,Referral,2026-11-04,Bronze
+C0499,Gaurav Brooks,gaurav.brooks499@shoppulse.example,East,Kolkata,19.0,Female,Referral,2025-08-21,Gold
+C0500,Leo Bennett,leo.bennett500@shoppulse.example,North,Chandigarh,37.0,Female,Paid Ads,2025-12-29,Silver
+C0501,Leo Malhotra,leo.malhotra501@shoppulse.example,South,Hyderabad,35.0,Female,Organic Search,2026-03-29,Gold
+C0502,Pooja Brooks,pooja.brooks502@shoppulse.example,North,Delhi,36.0,Male,Organic Search,2025-08-08,Platinum
+C0503,Ethan Reddy,ethan.reddy503@shoppulse.example,West,Ahmedabad,19.0,Male,Referral,2026-10-26,Silver
+C0504,Noah Das,noah.das504@shoppulse.example,South,Hyderabad,30.0,Female,Organic Search,2025-03-12,Bronze
+C0505,Varun Kim,varun.kim505@shoppulse.example,West,Pune,41.0,Female,Paid Ads,2025-08-21,Platinum
+C0506,Aarav Sharma,aarav.sharma506@shoppulse.example,West,Surat,50.0,Female,Referral,2025-02-02,Gold
+C0507,Nikhil Chopra,nikhil.chopra507@shoppulse.example,South,Chennai,31.0,Male,Paid Ads,2025-06-27,Silver
+C0508,Shruti Hayes,shruti.hayes508@shoppulse.example,West,Ahmedabad,40.0,Male,Paid Ads,2025-10-28,Silver
+C0509,Aria Das,aria.das509@shoppulse.example,West,Surat,34.0,Female,Social Media,2025-12-04,Gold
+C0510,Aarav Joshi,aarav.joshi510@shoppulse.example,South,Hyderabad,32.0,Male,Email Campaign,2026-02-04,Bronze
+C0511,Olivia Bansal,olivia.bansal511@shoppulse.example,South,Bengaluru,29.0,Male,Paid Ads,2026-03-30,Silver
+C0512,Liam Verma,liam.verma512@shoppulse.example,South,Chennai,33.0,Female,Organic Search,2026-01-21,Silver
+C0513,Gaurav Iyer,gaurav.iyer513@shoppulse.example,South,Hyderabad,39.0,Non-binary,Referral,2026-09-20,Silver
+C0514,Suresh Brooks,suresh.brooks514@shoppulse.example,South,Kochi,40.0,Male,Social Media,2025-08-24,Silver
+C0515,Maya Singh,maya.singh515@shoppulse.example,West,Ahmedabad,21.0,Female,Paid Ads,2026-11-09,Silver
+C0516,Tanvi Desai,tanvi.desai516@shoppulse.example,South,,28.0,Male,Social Media,2026-07-08,Silver
+C0517,Shruti Morgan,shruti.morgan517@shoppulse.example,South,Hyderabad,23.0,Male,Social Media,2025-04-03,Platinum
+C0518,Chloe Gupta,chloe.gupta518@shoppulse.example,North,Lucknow,33.0,Female,Organic Search,2025-08-15,Platinum
+C0519,Aditi Gupta,aditi.gupta519@shoppulse.example,North,Chandigarh,29.0,Female,Organic Search,2026-11-23,Bronze
+C0520,Suresh Morgan,suresh.morgan520@shoppulse.example,East,Bhubaneswar,36.0,Male,Paid Ads,2026-05-09,Gold
+C0521,Manish Wright,manish.wright521@shoppulse.example,South,Chennai,36.0,Female,Referral,2025-02-28,Platinum
+C0522,Daniel Collins,daniel.collins522@shoppulse.example,East,Patna,18.0,Female,Paid Ads,2025-11-11,Silver
+C0523,Aditya Gupta,aditya.gupta523@shoppulse.example,South,Chennai,18.0,Male,Paid Ads,2025-01-29,Gold
+C0524,Arjun Brooks,arjun.brooks524@shoppulse.example,South,Bengaluru,32.0,Female,Referral,2026-05-29,Silver
+C0525,Nandini Kapoor,nandini.kapoor525@shoppulse.example,East,Kolkata,44.0,Female,Referral,2026-04-14,Gold
+C0526,Siddharth Rivera,siddharth.rivera526@shoppulse.example,West,Pune,28.0,Male,Organic Search,2026-02-18,Silver
+C0527,Amelia Das,amelia.das527@shoppulse.example,South,Chennai,27.0,Female,Paid Ads,2026-11-06,Bronze
+C0528,Elena Collins,elena.collins528@shoppulse.example,East,Guwahati,42.0,Female,Referral,2025-03-24,Silver
+C0529,Ethan Patel,ethan.patel529@shoppulse.example,North,Delhi,40.0,Female,Paid Ads,2026-01-18,Platinum
+C0530,Meera Sharma,meera.sharma530@shoppulse.example,South,Chennai,23.0,Female,Paid Ads,2025-04-08,Bronze
+C0531,Rohan Bennett,rohan.bennett531@shoppulse.example,North,Chandigarh,39.0,Female,Organic Search,2025-11-09,Silver
+C0532,Rahul Menon,rahul.menon532@shoppulse.example,West,Mumbai,25.0,Male,Organic Search,2025-09-09,Silver
+C0533,Pranav Chopra,pranav.chopra533@shoppulse.example,West,Mumbai,27.0,Male,Organic Search,2026-06-06,Silver
+C0534,Kavya Wright,kavya.wright534@shoppulse.example,South,Chennai,23.0,Male,Email Campaign,2025-02-18,Gold
+C0535,Sophia Iyer,sophia.iyer535@shoppulse.example,South,Chennai,21.0,Non-binary,Organic Search,2025-01-12,Bronze
+C0536,Pooja Reed,pooja.reed536@shoppulse.example,  south ,Hyderabad,34.0,Female,Social Media,2025-06-09,Silver
+C0537,Rohan Wright,rohan.wright537@shoppulse.example,West,Pune,19.0,Female,Paid Ads,2025-12-23,Platinum
+C0538,Amelia Bennett,amelia.bennett538@shoppulse.example,Central,Indore,34.0,Male,Organic Search,2026-06-09,Silver
+C0539,Arjun Lopez,arjun.lopez539@shoppulse.example,North,Jaipur,34.0,Male,Social Media,2026-05-05,Silver
+C0540,Varun Mehta,varun.mehta540@shoppulse.example,South,Bengaluru,31.0,Male,Paid Ads,2025-10-11,Silver
+C0541,Rahul Joshi,rahul.joshi541@shoppulse.example,East,Guwahati,28.0,Female,Social Media,2026-06-23,Gold
+C0542,Emma Singh,emma.singh542@shoppulse.example,South,Chennai,26.0,Female,Referral,2025-04-03,Silver
+C0543,Neha Patel,neha.patel543@shoppulse.example,East,Guwahati,22.0,Male,Social Media,2026-11-17,Gold
+C0544,Ethan Rivera,ethan.rivera544@shoppulse.example,North,Lucknow,46.0,Female,Social Media,2025-05-17,Gold
+C0545,Manish Iyer,manish.iyer545@shoppulse.example,North,Delhi,31.0,Female,Organic Search,2026-12-06,Bronze
+C0546,Rahul Verma,rahul.verma546@shoppulse.example,North,Lucknow,30.0,Female,Referral,2026-09-03,Silver
+C0547,Shruti Desai,shruti.desai547@shoppulse.example,East,Kolkata,24.0,Female,Organic Search,2026-11-06,Bronze
+C0548,Elena Nair,elena.nair548@shoppulse.example,South,Kochi,45.0,Female,Social Media,2026-08-07,Bronze
+C0549,Rohan Kumar,rohan.kumar549@shoppulse.example,West,Mumbai,27.0,Male,Email Campaign,2026-12-11,Bronze
+C0550,Rahul Malhotra,rahul.malhotra550@shoppulse.example,East,Bhubaneswar,35.0,Female,Referral,2026-11-12,Bronze
+C0551,Karthik Brooks,karthik.brooks551@shoppulse.example,West,Surat,37.0,Female,Social Media,2026-08-19,Gold
+C0552,Tanvi Rao,tanvi.rao552@shoppulse.example,  east ,Patna,34.0,Male,Email Campaign,2026-05-18,Bronze
+C0553,Gaurav Reed,gaurav.reed553@shoppulse.example,West,Ahmedabad,19.0,Male,Referral,2025-08-18,Silver
+C0554,Leo Menon,leo.menon554@shoppulse.example,South,Kochi,39.0,Non-binary,Paid Ads,2025-04-23,Silver
+C0555,Daniel Patel,daniel.patel555@shoppulse.example,East,Guwahati,27.0,Male,Organic Search,2026-12-04,Bronze
+C0556,Chloe Das,chloe.das556@shoppulse.example,Central,Bhopal,40.0,Female,Organic Search,2025-12-09,Silver
+C0557,Mia Chopra,mia.chopra557@shoppulse.example,North,Jaipur,26.0,Male,Organic Search,2025-08-26,Silver
+C0558,Liam Joshi,liam.joshi558@shoppulse.example,South,Bengaluru,32.0,Female,Referral,2024-12-28,Gold
+C0559,Ananya Bennett,ananya.bennett559@shoppulse.example,South,Kochi,37.0,Male,Paid Ads,2026-09-17,Bronze
+C0560,Elena Rivera,elena.rivera560@shoppulse.example,North,Delhi,44.0,Male,Paid Ads,2025-01-13,Silver
+C0561,Meera Nair,meera.nair561@shoppulse.example,West,Surat,38.0,Female,Email Campaign,2026-01-06,Silver
+C0562,Nandini Kapoor,nandini.kapoor562@shoppulse.example,West,Pune,37.0,Male,Organic Search,2026-10-18,Platinum
+C0563,Nikhil Gupta,nikhil.gupta563@shoppulse.example,South,Kochi,39.0,Male,Social Media,2026-03-22,Platinum
+C0564,Olivia Kim,olivia.kim564@shoppulse.example,West,Pune,25.0,Female,Referral,2026-11-14,Bronze
+C0565,Nandini Carter,nandini.carter565@shoppulse.example,West,Mumbai,40.0,Female,Organic Search,2026-02-06,Silver
+C0566,Varun Patel,varun.patel566@shoppulse.example,West,Pune,30.0,Female,Email Campaign,2025-06-20,Silver
+C0567,Rohan Desai,rohan.desai567@shoppulse.example,North,Jaipur,30.0,Male,Organic Search,2025-12-16,Silver
+C0568,Pooja Singh,pooja.singh568@shoppulse.example,West,,33.0,Female,Organic Search,2026-08-14,Silver
+C0569,Priya Bennett,priya.bennett569@shoppulse.example,North,Chandigarh,29.0,Female,Organic Search,2026-09-17,Silver
+C0570,Aria Singh,aria.singh570@shoppulse.example,West,Mumbai,23.0,Female,Paid Ads,2025-11-16,Bronze
+C0571,Ananya Kapoor,ananya.kapoor571@shoppulse.example,North,Jaipur,33.0,Female,Organic Search,2026-10-17,Silver
+C0572,Ishita Hayes,ishita.hayes572@shoppulse.example,West,Mumbai,30.0,Non-binary,Paid Ads,2026-01-23,Bronze
+C0573,Noah Verma,noah.verma573@shoppulse.example,Central,Raipur,30.0,Male,Social Media,2026-10-29,Silver
+C0574,Maya Patel,maya.patel574@shoppulse.example,North,Jaipur,32.0,Female,Paid Ads,2025-04-29,Silver
+C0575,Varun Brooks,varun.brooks575@shoppulse.example,East,Bhubaneswar,18.0,Male,Email Campaign,2026-11-30,Bronze
+C0576,Priya Das,priya.das576@shoppulse.example,North,Jaipur,30.0,Male,Email Campaign,2025-04-29,Silver
+C0577,Omar Desai,omar.desai577@shoppulse.example,South,Hyderabad,46.0,Female,Paid Ads,2025-05-02,Gold
+C0578,Arjun Bhat,arjun.bhat578@shoppulse.example,West,Pune,45.0,Male,Social Media,2026-02-21,Gold
+C0579,Nandini Singh,nandini.singh579@shoppulse.example,West,Pune,33.0,Female,Paid Ads,2026-05-28,Silver
+C0580,Meera Patel,meera.patel580@shoppulse.example,West,Surat,33.0,Female,Email Campaign,2025-12-07,Gold
+C0581,Rahul Verma,rahul.verma581@shoppulse.example,North,Delhi,18.0,Male,Social Media,2026-01-04,Silver
+C0582,Aditya Desai,aditya.desai582@shoppulse.example,North,Delhi,27.0,Male,Paid Ads,2026-06-23,Silver
+C0583,Daniel Wright,daniel.wright583@shoppulse.example,West,Ahmedabad,39.0,Female,Organic Search,2025-06-18,Silver
+C0584,Aditya Reddy,aditya.reddy584@shoppulse.example,  south ,Bengaluru,29.0,Male,Email Campaign,2026-12-03,Bronze
+C0585,Vikram Joshi,vikram.joshi585@shoppulse.example,Central,Raipur,42.0,Male,Social Media,2026-07-24,Silver
+C0586,Nandini Kim,nandini.kim586@shoppulse.example,West,Surat,42.0,Male,Social Media,2026-02-19,Silver
+C0587,Emma Reddy,emma.reddy587@shoppulse.example,East,Patna,27.0,Male,Paid Ads,2026-08-19,Bronze
+C0588,Leo Reddy,leo.reddy588@shoppulse.example,East,Kolkata,34.0,Female,Organic Search,2026-01-15,Silver
+C0589,Nandini Kapoor,nandini.kapoor589@shoppulse.example,East,Kolkata,46.0,Female,Referral,2025-03-24,Bronze
+C0590,Noah Iyer,noah.iyer590@shoppulse.example,North,Chandigarh,19.0,Female,Paid Ads,2025-03-26,Gold
+C0591,Zain Malhotra,zain.malhotra591@shoppulse.example,Central,Indore,29.0,Male,Organic Search,2026-06-22,Silver
+C0592,Divya Gupta,divya.gupta592@shoppulse.example,North,Lucknow,18.0,Male,Referral,2026-05-06,Platinum
+C0593,Noah Rao,noah.rao593@shoppulse.example,South,Kochi,24.0,Male,Organic Search,2025-10-25,Gold
+C0594,Meera Rao,meera.rao594@shoppulse.example,West,Pune,50.0,Male,Social Media,2025-04-26,Platinum
+C0595,Pranav Kapoor,pranav.kapoor595@shoppulse.example,East,Kolkata,29.0,Female,Email Campaign,2026-12-17,Bronze
+C0596,Olivia Lopez,olivia.lopez596@shoppulse.example,East,Kolkata,18.0,Male,Referral,2025-09-30,Silver
+C0597,Maya Foster,maya.foster597@shoppulse.example,South,Bengaluru,23.0,Male,Organic Search,2026-05-26,Silver
+C0598,Kavya Nair,kavya.nair598@shoppulse.example,North,Delhi,18.0,Male,Referral,2025-06-14,Platinum
+C0599,Ritu Bennett,ritu.bennett599@shoppulse.example,Central,Indore,34.0,Male,Organic Search,2026-12-07,Bronze
+C0600,Chloe Joshi,chloe.joshi600@shoppulse.example,Central,Nagpur,36.0,Female,Email Campaign,2026-05-18,Platinum
+C0601,Deepak Kumar,deepak.kumar601@shoppulse.example,West,Mumbai,41.0,Female,Paid Ads,2026-04-18,Platinum
+C0602,Gaurav Bhat,gaurav.bhat602@shoppulse.example,West,Mumbai,,Non-binary,Organic Search,2025-08-09,Silver
+C0603,Liam Kapoor,liam.kapoor603@shoppulse.example,South,Chennai,19.0,Male,Organic Search,2026-11-22,Silver
+C0604,Amelia Lopez,amelia.lopez604@shoppulse.example,EAST,Patna,36.0,Male,Paid Ads,2025-03-11,Gold
+C0605,Rahul Sharma,rahul.sharma605@shoppulse.example,North,,31.0,Non-binary,Referral,2026-07-26,Platinum
+C0606,Gaurav Reddy,gaurav.reddy606@shoppulse.example,South,Hyderabad,42.0,Male,Organic Search,2025-12-31,Gold
+C0607,Ritu Bansal,ritu.bansal607@shoppulse.example,South,Chennai,40.0,Female,Social Media,2025-02-10,Platinum
+C0608,Lucas Patel,lucas.patel608@shoppulse.example,West,Pune,51.0,Male,Paid Ads,2026-06-26,Gold
+C0609,Rohan Mehta,rohan.mehta609@shoppulse.example,South,Kochi,24.0,Male,Email Campaign,2026-07-10,Silver
+C0610,Gaurav Nair,gaurav.nair610@shoppulse.example,West,Ahmedabad,22.0,Female,Referral,2026-06-27,Silver
+C0611,Lucas Bennett,lucas.bennett611@shoppulse.example,West,Ahmedabad,28.0,Non-binary,Organic Search,2026-07-02,Gold
+C0612,Elena Rao,elena.rao612@shoppulse.example,East,Patna,32.0,Male,Organic Search,2026-07-23,Platinum
+C0613,Ishita Foster,ishita.foster613@shoppulse.example,North,Chandigarh,26.0,Male,Paid Ads,2025-04-04,Bronze
+C0614,Neha Iyer,neha.iyer614@shoppulse.example,South,Bengaluru,24.0,Female,Social Media,2026-03-17,Bronze
+C0615,Liam Singh,liam.singh615@shoppulse.example,North,Lucknow,35.0,Male,Social Media,2026-03-19,Silver
+C0616,Karthik Mehta,karthik.mehta616@shoppulse.example,North,Delhi,28.0,Female,Paid Ads,2025-09-24,Silver
+C0617,Rohan Gupta,rohan.gupta617@shoppulse.example,SOUTH,Bengaluru,26.0,Female,Organic Search,2025-03-15,Silver
+C0618,Ritu Bhat,ritu.bhat618@shoppulse.example,South,Hyderabad,19.0,Female,Paid Ads,2026-09-14,Silver
+C0619,Siddharth Das,siddharth.das619@shoppulse.example,North,Delhi,18.0,Female,Organic Search,2026-09-03,Silver
+C0620,Zain Kapoor,zain.kapoor620@shoppulse.example,East,Bhubaneswar,45.0,Female,Organic Search,2026-08-30,Silver
+C0621,Arjun Patel,arjun.patel621@shoppulse.example,South,Bengaluru,45.0,Female,Organic Search,2025-06-16,Platinum
+C0622,Daniel Morgan,daniel.morgan622@shoppulse.example,East,Guwahati,40.0,Female,Paid Ads,2025-11-22,Gold
+C0623,Maya Mehta,maya.mehta623@shoppulse.example,North,Lucknow,37.0,Female,Organic Search,2026-10-23,Gold
+C0624,Aditya Singh,aditya.singh624@shoppulse.example,West,Ahmedabad,27.0,Male,Email Campaign,2026-04-11,Silver
+C0625,Manish Collins,manish.collins625@shoppulse.example,South,Bengaluru,38.0,Female,Paid Ads,2025-10-18,Silver
+C0626,Varun Mehta,varun.mehta626@shoppulse.example,South,Kochi,22.0,Male,Social Media,2026-07-27,Bronze
+C0627,Ritu Collins,ritu.collins627@shoppulse.example,South,Kochi,33.0,Female,Organic Search,2025-12-11,Gold
+C0628,Tanvi Bhat,tanvi.bhat628@shoppulse.example,West,Surat,25.0,Male,Social Media,2026-02-19,Silver
+C0629,Neha Kumar,neha.kumar629@shoppulse.example,West,Surat,38.0,Female,Organic Search,2026-08-26,Silver
+C0630,Pranav Joshi,pranav.joshi630@shoppulse.example,South,Kochi,47.0,Female,Organic Search,2026-07-11,Platinum
+C0631,Marcus Nair,marcus.nair631@shoppulse.example,North,Chandigarh,23.0,Male,Social Media,2025-03-31,Bronze
+C0632,Hannah Singh,hannah.singh632@shoppulse.example,South,Chennai,27.0,Male,Paid Ads,2026-03-18,Silver
+C0633,Manish Bansal,manish.bansal633@shoppulse.example,East,Guwahati,33.0,Male,Email Campaign,2026-11-02,Bronze
+C0634,Amelia Kim,amelia.kim634@shoppulse.example,West,Ahmedabad,18.0,Male,Organic Search,2025-02-16,Bronze
+C0635,Varun Iyer,varun.iyer635@shoppulse.example,West,Mumbai,18.0,Male,Organic Search,2026-02-23,Silver
+C0636,Aditi Rivera,aditi.rivera636@shoppulse.example,South,Hyderabad,47.0,Female,Referral,2026-01-13,Silver
+C0637,Shruti Foster,shruti.foster637@shoppulse.example,North,Chandigarh,35.0,Male,Organic Search,2026-01-06,Platinum
+C0638,Olivia Reed,olivia.reed638@shoppulse.example,Central,,27.0,Male,Organic Search,2025-11-02,Silver
+C0639,Chloe Reed,chloe.reed639@shoppulse.example,East,Patna,32.0,Female,Paid Ads,2026-03-27,Silver
+C0640,Neha Reed,neha.reed640@shoppulse.example,East,Patna,28.0,Female,Social Media,2026-09-18,Gold
+C0641,Ethan Hayes,ethan.hayes641@shoppulse.example,North,Delhi,33.0,Female,Referral,2025-07-08,Silver
+C0642,Chloe Gupta,chloe.gupta642@shoppulse.example,North,Jaipur,28.0,Female,Paid Ads,2026-06-26,Platinum
+C0643,Elena Kumar,elena.kumar643@shoppulse.example,West,Ahmedabad,31.0,Female,Referral,2025-06-15,Bronze
+C0644,Noah Wright,noah.wright644@shoppulse.example,East,Guwahati,39.0,Female,Paid Ads,2026-11-29,Bronze
+C0645,Daniel Bansal,daniel.bansal645@shoppulse.example,West,Ahmedabad,38.0,Female,Organic Search,2025-10-03,Silver
+C0646,Suresh Patel,suresh.patel646@shoppulse.example,South,Bengaluru,46.0,Female,Organic Search,2026-10-17,Platinum
+C0647,Ishita Das,ishita.das647@shoppulse.example,West,Mumbai,36.0,Male,Social Media,2026-02-23,Silver
+C0648,Shruti Joshi,shruti.joshi648@shoppulse.example,South,Hyderabad,33.0,Non-binary,Paid Ads,2025-10-16,Bronze
+C0649,Meera Singh,meera.singh649@shoppulse.example,West,Surat,48.0,Female,Social Media,2026-10-27,Gold
+C0650,Aria Brooks,aria.brooks650@shoppulse.example,North,Jaipur,30.0,Female,Social Media,2025-10-27,Platinum
+C0651,Ritu Wright,ritu.wright651@shoppulse.example,West,Pune,18.0,Female,Paid Ads,2025-06-24,Silver
+C0652,Nandini Sharma,nandini.sharma652@shoppulse.example,South,Kochi,40.0,Female,Paid Ads,2025-12-12,Gold
+C0653,Ethan Brooks,ethan.brooks653@shoppulse.example,Central,Raipur,35.0,Female,Referral,2026-11-19,Silver
+C0654,Karthik Menon,karthik.menon654@shoppulse.example,West,Surat,32.0,Male,Paid Ads,2026-04-07,Silver
+C0655,Emma Bennett,emma.bennett655@shoppulse.example,West,Pune,40.0,Female,Paid Ads,2026-03-08,Platinum
+C0656,Karthik Verma,karthik.verma656@shoppulse.example,WEST,Ahmedabad,28.0,Female,Organic Search,2026-05-19,Gold
+C0657,Sneha Nair,sneha.nair657@shoppulse.example,Central,Bhopal,18.0,Female,Email Campaign,2025-06-02,Silver
+C0658,Daniel Mehta,daniel.mehta658@shoppulse.example,South,Hyderabad,41.0,Female,Email Campaign,2025-11-15,Silver
+C0659,Vikram Collins,vikram.collins659@shoppulse.example,Central,Nagpur,26.0,Female,Social Media,2025-01-22,Silver
+C0660,Vikram Das,vikram.das660@shoppulse.example,West,Surat,23.0,Female,Paid Ads,2026-12-01,Bronze
+C0661,Olivia Malhotra,olivia.malhotra661@shoppulse.example,East,Bhubaneswar,18.0,Female,Referral,2025-03-22,Platinum
+C0662,Marcus Verma,marcus.verma662@shoppulse.example,Central,Nagpur,40.0,Male,Organic Search,2025-05-08,Platinum
+C0663,Priya Lopez,priya.lopez663@shoppulse.example,North,Delhi,18.0,Male,Email Campaign,2025-10-26,Silver
+C0664,Aditi Sharma,aditi.sharma664@shoppulse.example,East,Patna,44.0,Male,Paid Ads,2025-09-26,Silver
+C0665,Aarav Rivera,aarav.rivera665@shoppulse.example,Central,Raipur,29.0,Male,Organic Search,2026-03-10,Silver
+C0666,Aditi Nair,aditi.nair666@shoppulse.example,East,Kolkata,40.0,Male,Paid Ads,2026-09-01,Bronze
+C0667,Suresh Malhotra,suresh.malhotra667@shoppulse.example,North,Delhi,36.0,Male,Email Campaign,2025-04-19,Silver
+C0668,Elena Brooks,elena.brooks668@shoppulse.example,South,Kochi,50.0,Male,Social Media,2026-04-25,Platinum
+C0669,Mia Chopra,mia.chopra669@shoppulse.example,  south ,Bengaluru,36.0,Male,Social Media,2026-11-06,Silver
+C0670,Pranav Patel,pranav.patel670@shoppulse.example,North,Delhi,44.0,Female,Paid Ads,2026-01-04,Silver
+C0671,Marcus Collins,marcus.collins671@shoppulse.example,Central,Bhopal,27.0,Male,Social Media,2026-08-01,Gold
+C0672,Olivia Patel,olivia.patel672@shoppulse.example,South,Bengaluru,18.0,Male,Organic Search,2026-03-06,Silver
+C0673,Ritu Verma,ritu.verma673@shoppulse.example,South,Hyderabad,42.0,Male,Social Media,2026-10-26,Platinum
+C0674,Amelia Desai,amelia.desai674@shoppulse.example,North,Chandigarh,18.0,Female,Paid Ads,2025-11-25,Bronze
+C0675,Omar Mehta,omar.mehta675@shoppulse.example,South,Hyderabad,40.0,Female,Social Media,2026-08-17,Silver
+C0676,Meera Foster,meera.foster676@shoppulse.example,North,Jaipur,22.0,Female,Referral,2026-03-28,Silver
+C0677,Elena Rivera,elena.rivera677@shoppulse.example,West,Mumbai,35.0,Male,Social Media,2025-02-02,Platinum
+C0678,Zain Kapoor,zain.kapoor678@shoppulse.example,South,Kochi,50.0,Male,Referral,2025-05-09,Gold
+C0679,Gaurav Chopra,gaurav.chopra679@shoppulse.example,Central,Indore,39.0,Male,Referral,2026-09-27,Silver
+C0680,Ritu Brooks,ritu.brooks680@shoppulse.example,SOUTH,Hyderabad,30.0,Male,Organic Search,2026-12-11,Bronze
+C0681,Ethan Desai,ethan.desai681@shoppulse.example,South,Hyderabad,37.0,Male,Organic Search,2026-01-28,Gold
+C0682,Siddharth Reddy,siddharth.reddy682@shoppulse.example,North,Jaipur,27.0,Male,Paid Ads,2026-10-29,Silver
+C0683,Maya Reddy,maya.reddy683@shoppulse.example,North,Delhi,54.0,Male,Email Campaign,2025-01-01,Gold
+C0684,Vikram Chopra,vikram.chopra684@shoppulse.example,West,Ahmedabad,26.0,Male,Paid Ads,2026-10-25,Silver
+C0685,Manish Desai,manish.desai685@shoppulse.example,North,Lucknow,31.0,Female,Social Media,2026-04-27,Silver
+C0686,Olivia Nair,olivia.nair686@shoppulse.example,Central,Bhopal,38.0,Female,Organic Search,2026-10-22,Silver
+C0687,Maya Malhotra,maya.malhotra687@shoppulse.example,East,Guwahati,36.0,Female,Organic Search,2025-04-19,Platinum
+C0688,Arjun Iyer,arjun.iyer688@shoppulse.example,West,Surat,37.0,Male,Paid Ads,2025-04-21,Silver
+C0689,Elena Rao,elena.rao689@shoppulse.example,East,Bhubaneswar,28.0,Male,Organic Search,2025-11-16,Bronze
+C0690,Maya Das,maya.das690@shoppulse.example,North,Lucknow,30.0,Male,Social Media,2025-10-24,Gold
+C0691,Mia Singh,mia.singh691@shoppulse.example,Central,Indore,41.0,Female,Paid Ads,2026-01-17,Platinum
+C0692,Emma Kim,emma.kim692@shoppulse.example,South,Bengaluru,41.0,Male,Paid Ads,2025-01-18,Gold
+C0693,Gaurav Bhat,gaurav.bhat693@shoppulse.example,North,Jaipur,36.0,Female,Organic Search,2026-12-16,Bronze
+C0694,Maya Patel,maya.patel694@shoppulse.example,Central,Raipur,45.0,Male,Social Media,2025-01-21,Bronze
+C0695,Shruti Collins,shruti.collins695@shoppulse.example,  west ,Mumbai,42.0,Male,Social Media,2025-03-30,Platinum
+C0696,Suresh Reed,suresh.reed696@shoppulse.example,West,Pune,40.0,Male,Social Media,2025-04-25,Platinum
+C0697,Omar Hayes,omar.hayes697@shoppulse.example,Central,,18.0,Female,Paid Ads,2025-04-16,Silver
+C0698,Marcus Kumar,marcus.kumar698@shoppulse.example,East,Bhubaneswar,36.0,Male,Organic Search,2026-08-26,Gold
+C0699,Leo Bhat,leo.bhat699@shoppulse.example,West,Pune,34.0,Female,Paid Ads,2025-11-08,Bronze
+C0700,Vikram Hayes,vikram.hayes700@shoppulse.example,South,Kochi,46.0,Male,Paid Ads,2025-03-08,Bronze
+C0701,Ethan Kapoor,ethan.kapoor701@shoppulse.example,South,Chennai,18.0,Female,Social Media,2026-12-13,Bronze
+C0702,Aditi Joshi,aditi.joshi702@shoppulse.example,South,Bengaluru,31.0,Male,Organic Search,2026-01-09,Gold
+C0703,Kavya Patel,kavya.patel703@shoppulse.example,South,Hyderabad,33.0,Female,Paid Ads,2026-03-16,Silver
+C0704,Vikram Patel,vikram.patel704@shoppulse.example,West,Pune,22.0,Male,Social Media,2026-09-21,Silver
+C0705,Marcus Carter,marcus.carter705@shoppulse.example,South,Kochi,24.0,Male,Paid Ads,2025-05-29,Silver
+C0706,Aditya Wright,aditya.wright706@shoppulse.example,South,Chennai,47.0,Female,Social Media,2025-02-14,Platinum
+C0707,Siddharth Rao,siddharth.rao707@shoppulse.example,West,Ahmedabad,37.0,Female,Organic Search,2026-10-29,Gold
+C0708,Divya Reddy,divya.reddy708@shoppulse.example,Central,Bhopal,50.0,Male,Paid Ads,2026-07-02,Silver
+C0709,Hannah Carter,hannah.carter709@shoppulse.example,Central,,31.0,Female,Paid Ads,2026-06-24,Silver
+C0710,Priya Kim,priya.kim710@shoppulse.example,Central,Bhopal,19.0,Non-binary,Email Campaign,2026-12-08,Bronze
+C0711,Tanvi Kapoor,tanvi.kapoor711@shoppulse.example,South,Chennai,29.0,Male,Email Campaign,2026-06-11,Silver
+C0712,Aria Morgan,aria.morgan712@shoppulse.example,South,Bengaluru,28.0,Female,Social Media,2026-08-08,Bronze
+C0713,Priya Kim,priya.kim713@shoppulse.example,East,Bhubaneswar,39.0,Male,Paid Ads,2026-07-10,Platinum
+C0714,Mia Desai,mia.desai714@shoppulse.example,  west ,Ahmedabad,39.0,Non-binary,Organic Search,2025-02-26,Platinum
+C0715,Aditi Malhotra,aditi.malhotra715@shoppulse.example,South,Bengaluru,37.0,Female,Email Campaign,2025-09-13,Silver
+C0716,Shruti Sharma,shruti.sharma716@shoppulse.example,South,Chennai,54.0,Female,Paid Ads,2025-05-15,Silver
+C0717,Pranav Foster,pranav.foster717@shoppulse.example,West,Ahmedabad,44.0,Female,Organic Search,2025-04-01,Silver
+C0718,Mia Gupta,mia.gupta718@shoppulse.example,North,Jaipur,24.0,Male,Paid Ads,2026-03-26,Bronze
+C0719,Mia Rivera,mia.rivera719@shoppulse.example,  north ,Lucknow,42.0,Female,Referral,2026-06-18,Gold
+C0720,Lucas Mehta,lucas.mehta720@shoppulse.example,North,Lucknow,33.0,Female,Paid Ads,2025-02-03,Silver
+C0721,Sophia Collins,sophia.collins721@shoppulse.example,North,Delhi,31.0,Female,Organic Search,2025-06-05,Gold
+C0722,Hannah Kapoor,hannah.kapoor722@shoppulse.example,South,Kochi,46.0,Male,Email Campaign,2026-07-18,Silver
+C0723,Olivia Kumar,olivia.kumar723@shoppulse.example,East,Guwahati,24.0,Non-binary,Referral,2025-08-26,Silver
+C0724,Divya Hayes,divya.hayes724@shoppulse.example,East,Kolkata,41.0,Female,Social Media,2026-01-24,Gold
+C0725,Chloe Mehta,chloe.mehta725@shoppulse.example,South,Bengaluru,40.0,Female,Organic Search,2025-07-09,Silver
+C0726,Emma Kumar,emma.kumar726@shoppulse.example,East,Bhubaneswar,24.0,Female,Social Media,2025-02-10,Silver
+C0727,Manish Bansal,manish.bansal727@shoppulse.example,South,Chennai,18.0,Female,Organic Search,2026-09-09,Silver
+C0728,Suresh Hayes,suresh.hayes728@shoppulse.example,West,Surat,32.0,Female,Paid Ads,2025-11-26,Bronze
+C0729,Aditya Malhotra,aditya.malhotra729@shoppulse.example,West,Mumbai,18.0,Male,Paid Ads,2026-01-23,Bronze
+C0730,Liam Brooks,liam.brooks730@shoppulse.example,South,Chennai,43.0,Male,Organic Search,2025-12-20,Silver
+C0731,Tanvi Joshi,tanvi.joshi731@shoppulse.example,West,Mumbai,36.0,Male,Social Media,2026-02-02,Platinum
+C0732,Ritu Mehta,ritu.mehta732@shoppulse.example,North,Delhi,46.0,Female,Paid Ads,2025-10-06,Silver
+C0733,Liam Reed,liam.reed733@shoppulse.example,NORTH,Delhi,35.0,Female,Organic Search,2025-09-05,Silver
+C0734,Nikhil Reddy,nikhil.reddy734@shoppulse.example,North,Delhi,47.0,Male,Social Media,2025-01-09,Bronze
+C0735,Rahul Joshi,rahul.joshi735@shoppulse.example,West,Mumbai,27.0,Female,Organic Search,2025-03-09,Bronze
+C0736,Siddharth Chopra,siddharth.chopra736@shoppulse.example,South,Bengaluru,37.0,Female,Organic Search,2026-10-12,Silver
+C0737,Rahul Kapoor,rahul.kapoor737@shoppulse.example,North,Delhi,29.0,Male,Email Campaign,2025-08-29,Platinum
+C0738,Liam Hayes,liam.hayes738@shoppulse.example,West,Pune,31.0,Female,Paid Ads,2026-12-06,Bronze
+C0739,Noah Desai,noah.desai739@shoppulse.example,South,Chennai,33.0,Male,Organic Search,2025-04-06,Platinum
+C0740,Zain Kapoor,zain.kapoor740@shoppulse.example,East,Kolkata,36.0,Female,Organic Search,2026-03-26,Silver
+C0741,Leo Bansal,leo.bansal741@shoppulse.example,West,Surat,26.0,Male,Organic Search,2025-08-13,Silver
+C0742,Liam Hayes,liam.hayes742@shoppulse.example,North,Lucknow,37.0,Female,Referral,2026-03-10,Silver
+C0743,Aditi Kim,aditi.kim743@shoppulse.example,West,Mumbai,33.0,Female,Social Media,2025-05-07,Bronze
+C0744,Rahul Bennett,rahul.bennett744@shoppulse.example,North,Lucknow,20.0,Female,Organic Search,2025-06-29,Bronze
+C0745,Zain Das,zain.das745@shoppulse.example,West,Surat,18.0,Male,Paid Ads,2026-06-26,Silver
+C0746,Meera Collins,meera.collins746@shoppulse.example,North,Jaipur,43.0,Female,Paid Ads,2026-08-23,Gold
+C0747,Ananya Kumar,ananya.kumar747@shoppulse.example,South,Bengaluru,18.0,Female,Email Campaign,2025-09-13,Silver
+C0748,Amelia Verma,amelia.verma748@shoppulse.example,West,Surat,31.0,Male,Social Media,2025-03-11,Gold
+C0749,Nikhil Bennett,nikhil.bennett749@shoppulse.example,West,Mumbai,19.0,Female,Email Campaign,2026-09-07,Platinum
+C0750,Manish Rivera,manish.rivera750@shoppulse.example,South,Bengaluru,49.0,Male,Organic Search,2026-08-07,Silver
+C0751,Arjun Bansal,arjun.bansal751@shoppulse.example,West,Surat,38.0,Male,Social Media,2026-05-04,Silver
+C0752,Lucas Wright,lucas.wright752@shoppulse.example,South,Hyderabad,36.0,Non-binary,Paid Ads,2025-03-19,Silver
+C0753,Amelia Brooks,amelia.brooks753@shoppulse.example,West,Ahmedabad,25.0,Male,Paid Ads,2025-07-18,Platinum
+C0754,Varun Patel,varun.patel754@shoppulse.example,West,Ahmedabad,19.0,Female,Paid Ads,2026-03-19,Silver
+C0755,Hannah Chopra,hannah.chopra755@shoppulse.example,South,Chennai,34.0,Female,Referral,2026-08-12,Bronze
+C0756,Siddharth Patel,siddharth.patel756@shoppulse.example,East,Kolkata,32.0,Male,Paid Ads,2026-04-22,Bronze
+C0757,Ishita Patel,ishita.patel757@shoppulse.example,West,Mumbai,22.0,Male,Email Campaign,2025-11-05,Silver
+C0758,Olivia Verma,olivia.verma758@shoppulse.example,West,Pune,22.0,Female,Paid Ads,2026-10-05,Silver
+C0759,Ritu Hayes,ritu.hayes759@shoppulse.example,Central,Bhopal,22.0,Female,Paid Ads,2025-05-28,Bronze
+C0760,Nikhil Nair,nikhil.nair760@shoppulse.example,South,Kochi,21.0,Female,Social Media,2025-05-05,Silver
+C0761,Tanvi Das,tanvi.das761@shoppulse.example,North,Lucknow,27.0,Male,Paid Ads,2025-05-01,Silver
+C0762,Ritu Reed,ritu.reed762@shoppulse.example,West,Ahmedabad,36.0,Female,Organic Search,2026-03-17,Silver
+C0763,Sophia Joshi,sophia.joshi763@shoppulse.example,Central,Bhopal,37.0,Female,Referral,2026-01-02,Gold
+C0764,Elena Reed,elena.reed764@shoppulse.example,Central,Indore,32.0,Female,Paid Ads,2026-06-08,Silver
+C0765,Omar Bansal,omar.bansal765@shoppulse.example,West,Surat,34.0,Male,Paid Ads,2026-04-18,Bronze
+C0766,Ishita Kapoor,ishita.kapoor766@shoppulse.example,East,Guwahati,38.0,Female,Referral,2026-08-24,Gold
+C0767,Priya Chopra,priya.chopra767@shoppulse.example,West,Ahmedabad,18.0,Male,Paid Ads,2026-04-26,Silver
+C0768,Rohan Malhotra,rohan.malhotra768@shoppulse.example,North,Chandigarh,34.0,Female,Organic Search,2026-06-11,Bronze
+C0769,Rohan Lopez,rohan.lopez769@shoppulse.example,  west ,Mumbai,45.0,Male,Social Media,2025-02-14,Platinum
+C0770,Gaurav Hayes,gaurav.hayes770@shoppulse.example,West,Mumbai,18.0,Female,Paid Ads,2025-09-02,Bronze
+C0771,Leo Iyer,leo.iyer771@shoppulse.example,East,Guwahati,18.0,Male,Paid Ads,2024-12-28,Platinum
+C0772,Manish Bennett,manish.bennett772@shoppulse.example,West,Surat,31.0,Female,Social Media,2025-03-14,Silver
+C0773,Neha Bhat,neha.bhat773@shoppulse.example,Central,Raipur,43.0,Male,Paid Ads,2025-05-21,Bronze
+C0774,Chloe Iyer,chloe.iyer774@shoppulse.example,  south ,Kochi,31.0,Female,Paid Ads,2026-09-27,Gold
+C0775,Zain Hayes,zain.hayes775@shoppulse.example,West,Mumbai,38.0,Male,Referral,2025-12-26,Bronze
+C0776,Hannah Chopra,hannah.chopra776@shoppulse.example,South,Kochi,35.0,Male,Paid Ads,2026-11-24,Bronze
+C0777,Pooja Morgan,pooja.morgan777@shoppulse.example,South,Kochi,21.0,Male,Email Campaign,2025-11-04,Bronze
+C0778,Pooja Bansal,pooja.bansal778@shoppulse.example,North,Chandigarh,23.0,Male,Email Campaign,2026-09-08,Silver
+C0779,Ishita Gupta,ishita.gupta779@shoppulse.example,West,Surat,18.0,Male,Paid Ads,2025-05-20,Silver
+C0780,Karthik Rao,karthik.rao780@shoppulse.example,West,Mumbai,47.0,Female,Paid Ads,2024-12-31,Silver
+C0781,Priya Nair,priya.nair781@shoppulse.example,East,Bhubaneswar,40.0,Female,Referral,2025-03-14,Bronze
+C0782,Elena Bansal,elena.bansal782@shoppulse.example,South,Bengaluru,32.0,Male,Organic Search,2026-02-16,Gold
+C0783,Omar Foster,omar.foster783@shoppulse.example,West,Ahmedabad,30.0,Female,Paid Ads,2025-09-27,Bronze
+C0784,Mia Carter,mia.carter784@shoppulse.example,West,Pune,25.0,Male,Organic Search,2026-03-28,Silver
+C0785,Lucas Desai,lucas.desai785@shoppulse.example,North,Delhi,36.0,Male,Email Campaign,2026-05-01,Silver
+C0786,Maya Malhotra,maya.malhotra786@shoppulse.example,South,Hyderabad,26.0,Female,Organic Search,2026-07-10,Silver
+C0787,Shruti Rao,shruti.rao787@shoppulse.example,Central,Indore,29.0,Female,Organic Search,2025-02-01,Silver
+C0788,Zain Bhat,zain.bhat788@shoppulse.example,North,Jaipur,27.0,Male,Paid Ads,2025-04-22,Silver
+C0789,Daniel Bhat,daniel.bhat789@shoppulse.example,Central,Nagpur,40.0,Male,Social Media,2026-07-12,Gold
+C0790,Priya Kapoor,priya.kapoor790@shoppulse.example,Central,Bhopal,31.0,Male,Referral,2025-05-07,Bronze
+C0791,Maya Gupta,maya.gupta791@shoppulse.example,North,Chandigarh,34.0,Male,Social Media,2026-11-22,Bronze
+C0792,Zain Reed,zain.reed792@shoppulse.example,West,Ahmedabad,22.0,Male,Organic Search,2025-08-08,Silver
+C0793,Liam Brooks,liam.brooks793@shoppulse.example,Central,Indore,26.0,Non-binary,Organic Search,2026-06-12,Silver
+C0794,Hannah Hayes,hannah.hayes794@shoppulse.example,  north ,Delhi,34.0,Male,Referral,2025-01-21,Gold
+C0795,Maya Mehta,maya.mehta795@shoppulse.example,North,Lucknow,18.0,Male,Organic Search,2026-01-28,Platinum
+C0796,Ishita Hayes,ishita.hayes796@shoppulse.example,Central,Nagpur,30.0,Female,Email Campaign,2026-05-31,Gold
+C0797,Siddharth Carter,siddharth.carter797@shoppulse.example,West,Surat,32.0,Female,Social Media,2025-06-04,Gold
+C0798,Meera Nair,meera.nair798@shoppulse.example,North,Delhi,21.0,Female,Paid Ads,2025-04-21,Gold
+C0799,Olivia Reddy,olivia.reddy799@shoppulse.example,South,Kochi,42.0,Female,Paid Ads,2026-11-20,Platinum
+C0800,Sneha Bhat,sneha.bhat800@shoppulse.example,West,Pune,36.0,Male,Social Media,2025-01-01,Silver
+C0801,Mia Bhat,mia.bhat801@shoppulse.example,East,Kolkata,31.0,Female,Paid Ads,2026-07-01,Silver
+C0802,Olivia Verma,olivia.verma802@shoppulse.example,Central,Indore,26.0,Male,Paid Ads,2026-12-10,Bronze
+C0803,Karthik Carter,karthik.carter803@shoppulse.example,North,Delhi,18.0,Male,Paid Ads,2026-02-21,Silver
+C0804,Ishita Sharma,ishita.sharma804@shoppulse.example,South,Bengaluru,41.0,Female,Referral,2026-11-27,Bronze
+C0805,Ananya Kapoor,ananya.kapoor805@shoppulse.example,South,Bengaluru,28.0,Female,Social Media,2026-07-10,Silver
+C0806,Nikhil Joshi,nikhil.joshi806@shoppulse.example,South,Kochi,19.0,Male,Organic Search,2025-12-24,Bronze
+C0807,Suresh Singh,suresh.singh807@shoppulse.example,North,Lucknow,26.0,Female,Social Media,2025-09-02,Silver
+C0808,Hannah Verma,hannah.verma808@shoppulse.example,  west ,Pune,37.0,Male,Paid Ads,2025-01-08,Bronze
+C0809,Nandini Gupta,nandini.gupta809@shoppulse.example,West,Ahmedabad,35.0,Female,Referral,2026-02-15,Silver
+C0810,Tanvi Collins,tanvi.collins810@shoppulse.example,West,Pune,,Female,Email Campaign,2026-06-05,Silver
+C0811,Maya Reed,maya.reed811@shoppulse.example,North,Lucknow,43.0,Male,Paid Ads,2026-11-04,Bronze
+C0812,Suresh Nair,suresh.nair812@shoppulse.example,East,Kolkata,19.0,Female,Paid Ads,2026-01-01,Silver
+C0813,Aria Menon,aria.menon813@shoppulse.example,South,Bengaluru,45.0,Female,Social Media,2026-07-17,Platinum
+C0814,Neha Kim,neha.kim814@shoppulse.example,North,Lucknow,34.0,Male,Social Media,2026-05-05,Gold
+C0815,Pranav Menon,pranav.menon815@shoppulse.example,South,Hyderabad,29.0,Male,Organic Search,2025-03-02,Platinum
+C0816,Karthik Reed,karthik.reed816@shoppulse.example,East,Kolkata,30.0,Female,Paid Ads,2026-05-22,Platinum
+C0817,Aditi Lopez,aditi.lopez817@shoppulse.example,South,Chennai,33.0,Female,Referral,2026-11-04,Bronze
+C0818,Arjun Sharma,arjun.sharma818@shoppulse.example,North,Delhi,38.0,Female,Referral,2025-02-05,Gold
+C0819,Meera Chopra,meera.chopra819@shoppulse.example,South,Hyderabad,18.0,Female,Organic Search,2026-06-19,Silver
+C0820,Divya Rao,divya.rao820@shoppulse.example,Central,Raipur,25.0,Female,Email Campaign,2026-02-18,Silver
+C0821,Suresh Kim,suresh.kim821@shoppulse.example,North,Delhi,33.0,Male,Organic Search,2026-08-02,Bronze
+C0822,Leo Kapoor,leo.kapoor822@shoppulse.example,North,Lucknow,44.0,Female,Paid Ads,2025-05-27,Silver
+C0823,Ananya Patel,ananya.patel823@shoppulse.example,SOUTH,Chennai,43.0,Male,Referral,2025-02-23,Gold
+C0824,Divya Lopez,divya.lopez824@shoppulse.example,East,Guwahati,48.0,Male,Paid Ads,2025-04-12,Silver
+C0825,Liam Brooks,liam.brooks825@shoppulse.example,South,Hyderabad,43.0,Female,Referral,2026-10-18,Silver
+C0826,Suresh Rivera,suresh.rivera826@shoppulse.example,Central,Nagpur,25.0,Female,Social Media,2026-04-24,Bronze
+C0827,Chloe Gupta,chloe.gupta827@shoppulse.example,West,Pune,32.0,Male,Organic Search,2025-06-12,Gold
+C0828,Olivia Bansal,olivia.bansal828@shoppulse.example,North,Delhi,43.0,Male,Email Campaign,2025-05-29,Silver
+C0829,Neha Reddy,neha.reddy829@shoppulse.example,West,Ahmedabad,42.0,Female,Paid Ads,2025-07-04,Silver
+C0830,Nikhil Bennett,nikhil.bennett830@shoppulse.example,West,Mumbai,31.0,Male,Social Media,2025-03-23,Silver
+C0831,Karthik Nair,karthik.nair831@shoppulse.example,Central,Raipur,37.0,Male,Social Media,2026-10-30,Bronze
+C0832,Amelia Verma,amelia.verma832@shoppulse.example,West,,28.0,Male,Paid Ads,2025-06-20,Gold
+C0833,Siddharth Kapoor,siddharth.kapoor833@shoppulse.example,West,Surat,18.0,Female,Social Media,2026-09-02,Platinum
+C0834,Arjun Iyer,arjun.iyer834@shoppulse.example,West,Surat,31.0,Male,Email Campaign,2025-12-08,Silver
+C0835,Liam Bennett,liam.bennett835@shoppulse.example,South,Hyderabad,31.0,Male,Organic Search,2025-10-14,Silver
+C0836,Pooja Singh,pooja.singh836@shoppulse.example,West,Surat,28.0,Male,Social Media,2025-05-25,Platinum
+C0837,Maya Hayes,maya.hayes837@shoppulse.example,Central,Raipur,38.0,Female,Organic Search,2026-06-04,Platinum
+C0838,Manish Kim,manish.kim838@shoppulse.example,Central,Bhopal,30.0,Male,Paid Ads,2025-08-08,Silver
+C0839,Ananya Kapoor,ananya.kapoor839@shoppulse.example,South,Chennai,36.0,Male,Social Media,2026-07-14,Gold
+C0840,Emma Singh,emma.singh840@shoppulse.example,West,Surat,40.0,Male,Referral,2025-01-24,Bronze
+C0841,Chloe Brooks,chloe.brooks841@shoppulse.example,Central,Raipur,55.0,Male,Social Media,2025-02-23,Bronze
+C0842,Deepak Mehta,deepak.mehta842@shoppulse.example,East,Guwahati,32.0,Female,Organic Search,2026-03-23,Silver
+C0843,Elena Rao,elena.rao843@shoppulse.example,North,Jaipur,44.0,Non-binary,Organic Search,2025-12-28,Silver
+C0844,Divya Nair,divya.nair844@shoppulse.example,West,Ahmedabad,35.0,Female,Referral,2026-09-18,Silver
+C0845,Lucas Sharma,lucas.sharma845@shoppulse.example,South,Hyderabad,35.0,Male,Social Media,2026-11-11,Bronze
+C0846,Aditya Brooks,aditya.brooks846@shoppulse.example,South,Hyderabad,32.0,Female,Social Media,2025-05-24,Silver
+C0847,Mia Malhotra,mia.malhotra847@shoppulse.example,WEST,Ahmedabad,34.0,Female,Paid Ads,2025-01-10,Gold
+C0848,Ananya Reed,ananya.reed848@shoppulse.example,Central,Raipur,30.0,Female,Organic Search,2026-04-27,Platinum
+C0849,Sophia Kim,sophia.kim849@shoppulse.example,West,Surat,42.0,Male,Referral,2026-11-03,Bronze
+C0850,Meera Mehta,meera.mehta850@shoppulse.example,South,Kochi,26.0,Male,Organic Search,2025-08-22,Silver
+C0851,Maya Wright,maya.wright851@shoppulse.example,North,Chandigarh,18.0,Male,Email Campaign,2026-11-06,Silver
+C0852,Divya Iyer,divya.iyer852@shoppulse.example,South,Chennai,27.0,Non-binary,Organic Search,2025-07-16,Gold
+C0853,Ritu Kapoor,ritu.kapoor853@shoppulse.example,South,Hyderabad,26.0,Male,Organic Search,2025-12-13,Silver
+C0854,Kavya Joshi,kavya.joshi854@shoppulse.example,West,Surat,27.0,Female,Organic Search,2026-03-25,Silver
+C0855,Lucas Bansal,lucas.bansal855@shoppulse.example,East,Guwahati,31.0,Female,Social Media,2026-11-01,Silver
+C0856,Arjun Collins,arjun.collins856@shoppulse.example,West,Surat,27.0,Male,Organic Search,2025-02-04,Silver
+C0857,Gaurav Rivera,gaurav.rivera857@shoppulse.example,North,Lucknow,31.0,Male,Paid Ads,2025-06-19,Platinum
+C0858,Marcus Gupta,marcus.gupta858@shoppulse.example,West,Mumbai,27.0,Male,Referral,2025-03-30,Bronze
+C0859,Divya Gupta,divya.gupta859@shoppulse.example,North,Delhi,36.0,Male,Email Campaign,2026-06-25,Silver
+C0860,Divya Joshi,divya.joshi860@shoppulse.example,Central,Nagpur,55.0,Female,Social Media,2025-05-30,Gold
+C0861,Ethan Carter,ethan.carter861@shoppulse.example,South,Bengaluru,34.0,Female,Paid Ads,2026-11-26,Bronze
+C0862,Emma Carter,emma.carter862@shoppulse.example,South,Bengaluru,28.0,Female,Organic Search,2025-01-25,Platinum
+C0863,Nikhil Gupta,nikhil.gupta863@shoppulse.example,North,Lucknow,18.0,Female,Referral,2025-09-07,Platinum
+C0864,Ananya Bansal,ananya.bansal864@shoppulse.example,South,Chennai,51.0,Male,Organic Search,2025-11-18,Bronze
+C0865,Divya Nair,divya.nair865@shoppulse.example,North,Chandigarh,35.0,Female,Paid Ads,2026-01-14,Silver
+C0866,Manish Collins,manish.collins866@shoppulse.example,East,Kolkata,31.0,Female,Paid Ads,2026-07-05,Silver
+C0867,Mia Verma,mia.verma867@shoppulse.example,SOUTH,Hyderabad,18.0,Female,Paid Ads,2025-05-07,Silver
+C0868,Meera Hayes,meera.hayes868@shoppulse.example,East,Bhubaneswar,31.0,Female,Social Media,2025-10-16,Silver
+C0869,Aarav Collins,aarav.collins869@shoppulse.example,Central,Nagpur,34.0,Female,Referral,2025-01-16,Gold
+C0870,Nikhil Rivera,nikhil.rivera870@shoppulse.example,Central,Bhopal,27.0,Male,Referral,2025-02-20,Silver
+C0871,Lucas Kumar,lucas.kumar871@shoppulse.example,South,Kochi,20.0,Non-binary,Referral,2026-07-28,Bronze
+C0872,Nandini Bhat,nandini.bhat872@shoppulse.example,East,Guwahati,19.0,Female,Social Media,2026-11-07,Bronze
+C0873,Hannah Carter,hannah.carter873@shoppulse.example,South,Kochi,51.0,Male,Email Campaign,2026-10-04,Gold
+C0874,Aarav Wright,aarav.wright874@shoppulse.example,North,Delhi,33.0,Male,Referral,2026-10-02,Silver
+C0875,Ethan Gupta,ethan.gupta875@shoppulse.example,West,Mumbai,27.0,Male,Paid Ads,2025-04-27,Bronze
+C0876,Varun Rivera,varun.rivera876@shoppulse.example,West,Ahmedabad,33.0,Female,Paid Ads,2025-06-02,Bronze
+C0877,Shruti Malhotra,shruti.malhotra877@shoppulse.example,South,Hyderabad,32.0,Female,Social Media,2025-03-19,Silver
+C0878,Amelia Bansal,amelia.bansal878@shoppulse.example,West,Pune,19.0,Female,Organic Search,2025-11-25,Silver
+C0879,Zain Bhat,zain.bhat879@shoppulse.example,North,Lucknow,41.0,Female,Organic Search,2026-01-16,Gold
+C0880,Rahul Joshi,rahul.joshi880@shoppulse.example,North,Chandigarh,31.0,Male,Social Media,2026-01-01,Platinum
+C0881,Aria Das,aria.das881@shoppulse.example,North,Delhi,34.0,Female,Email Campaign,2025-05-18,Silver
+C0882,Sophia Collins,sophia.collins882@shoppulse.example,North,Lucknow,47.0,Male,Referral,2026-12-14,Bronze
+C0883,Gaurav Das,gaurav.das883@shoppulse.example,North,Lucknow,20.0,Female,Paid Ads,2025-04-16,Silver
+C0884,Gaurav Morgan,gaurav.morgan884@shoppulse.example,South,Kochi,25.0,Non-binary,Organic Search,2025-08-03,Platinum
+C0885,Aditya Reed,aditya.reed885@shoppulse.example,Central,Bhopal,35.0,Female,Organic Search,2026-09-29,Gold
+C0886,Nandini Patel,nandini.patel886@shoppulse.example,East,Guwahati,41.0,Male,Social Media,2026-04-23,Gold
+C0887,Ananya Bennett,ananya.bennett887@shoppulse.example,East,Bhubaneswar,27.0,Male,Email Campaign,2025-08-01,Silver
+C0888,Elena Morgan,elena.morgan888@shoppulse.example,East,Kolkata,27.0,Male,Email Campaign,2026-05-01,Bronze
+C0889,Chloe Kumar,chloe.kumar889@shoppulse.example,West,Mumbai,38.0,Male,Email Campaign,2026-05-05,Silver
+C0890,Vikram Verma,vikram.verma890@shoppulse.example,West,Mumbai,54.0,Male,Paid Ads,2025-09-16,Silver
+C0891,Aditya Sharma,aditya.sharma891@shoppulse.example,South,Kochi,33.0,Female,Social Media,2025-09-15,Bronze
+C0892,Omar Patel,omar.patel892@shoppulse.example,South,Chennai,25.0,Male,Referral,2025-07-28,Platinum
+C0893,Mia Malhotra,mia.malhotra893@shoppulse.example,Central,Bhopal,22.0,Male,Referral,2025-08-05,Gold
+C0894,Pranav Joshi,pranav.joshi894@shoppulse.example,South,Bengaluru,31.0,Male,Organic Search,2026-01-16,Gold
+C0895,Varun Bansal,varun.bansal895@shoppulse.example,East,Bhubaneswar,41.0,Female,Organic Search,2026-09-23,Gold
+C0896,Aarav Singh,aarav.singh896@shoppulse.example,North,Delhi,59.0,Male,Paid Ads,2026-01-20,Gold
+C0897,Tanvi Malhotra,tanvi.malhotra897@shoppulse.example,West,Surat,30.0,Male,Referral,2026-06-11,Gold
+C0898,Amelia Bansal,amelia.bansal898@shoppulse.example,South,Hyderabad,33.0,Female,Organic Search,2025-11-08,Bronze
+C0899,Aarav Desai,aarav.desai899@shoppulse.example,West,Surat,49.0,Male,Referral,2025-12-29,Gold
+C0900,Deepak Bhat,deepak.bhat900@shoppulse.example,South,Bengaluru,35.0,Female,Paid Ads,2025-09-18,Platinum
+C0071,Karthik Malhotra,karthik.malhotra71@shoppulse.example,South,Chennai,23.0,Female,Organic Search,2025-02-09,Platinum
+C0828,Olivia Bansal,olivia.bansal828@shoppulse.example,North,Delhi,43.0,Male,Email Campaign,2025-05-29,Silver
+C0232,Omar Mehta,omar.mehta232@shoppulse.example,West,Ahmedabad,51.0,Male,Organic Search,2026-11-22,Bronze
+C0589,Nandini Kapoor,nandini.kapoor589@shoppulse.example,East,Kolkata,46.0,Female,Referral,2025-03-24,Bronze
+C0040,Ritu Bansal,ritu.bansal40@shoppulse.example,West,Ahmedabad,30.0,Female,Paid Ads,2025-08-18,Gold
+C0732,Ritu Mehta,ritu.mehta732@shoppulse.example,North,Delhi,46.0,Female,Paid Ads,2025-10-06,Silver
+C0300,Leo Das,leo.das300@shoppulse.example,West,Ahmedabad,39.0,Male,Paid Ads,2025-03-30,Silver
+C0111,Omar Menon,omar.menon111@shoppulse.example,East,Guwahati,31.0,Male,Organic Search,2025-01-27,Gold
+C0073,Liam Wright,liam.wright73@shoppulse.example,South,Hyderabad,29.0,Male,Email Campaign,2026-04-06,Gold
+C0087,Kavya Das,kavya.das87@shoppulse.example,East,Guwahati,28.0,Non-binary,Paid Ads,2026-07-31,Silver
+C0140,Zain Foster,zain.foster140@shoppulse.example,South,Kochi,47.0,Male,Organic Search,2026-06-02,Gold
+C0534,Kavya Wright,kavya.wright534@shoppulse.example,South,Chennai,23.0,Male,Email Campaign,2025-02-18,Gold
+C0802,Olivia Verma,olivia.verma802@shoppulse.example,Central,Indore,26.0,Male,Paid Ads,2026-12-10,Bronze
+C0121,Ananya Mehta,ananya.mehta121@shoppulse.example,West,Mumbai,22.0,Male,Social Media,2025-11-19,Silver
+C0712,Aria Morgan,aria.morgan712@shoppulse.example,South,Bengaluru,28.0,Female,Social Media,2026-08-08,Bronze
+C0591,Zain Malhotra,zain.malhotra591@shoppulse.example,Central,Indore,29.0,Male,Organic Search,2026-06-22,Silver
+C0169,Varun Kumar,varun.kumar169@shoppulse.example,South,Bengaluru,28.0,Female,Social Media,2025-01-25,Silver
+C0423,Leo Patel,leo.patel423@shoppulse.example,North,Lucknow,33.0,Male,Organic Search,2025-03-22,Silver
