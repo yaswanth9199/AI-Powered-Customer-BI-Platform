@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.git/
+.venv/
+venv/
+frontend/node_modules/
+scripts/
+demo_video_assets/
+AI_Powered_Customer_BI_Platform_Demo.mp4
+start.bat
