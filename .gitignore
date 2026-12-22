@@ -17,6 +17,7 @@ npm-debug.log*
 .env.*
 *.pem
 .vercel/
+.netlify/
 
 # Demo video & temporary generated assets
 AI_Powered_Customer_BI_Platform_Demo.mp4
